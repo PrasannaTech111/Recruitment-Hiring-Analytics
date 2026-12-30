@@ -1,0 +1,31 @@
+job_code,job_title,department,posted_date,is_technical
+JOB-001,Content Marketer,Marketing,2025-08-07,False
+JOB-002,Content Marketer,Marketing,2025-09-06,False
+JOB-003,Marketing Analyst,Marketing,2025-01-18,False
+JOB-004,SDR,Sales,2025-10-07,False
+JOB-005,Marketing Analyst,Marketing,2025-06-09,False
+JOB-006,Product Analyst,Product,2025-09-13,False
+JOB-007,Frontend Engineer,Engineering,2025-09-19,True
+JOB-008,Account Executive,Sales,2025-03-31,False
+JOB-009,Product Analyst,Product,2025-11-13,False
+JOB-010,Data Scientist,Data,2025-06-11,True
+JOB-011,CS Manager,Customer Success,2025-06-13,False
+JOB-012,Content Marketer,Marketing,2025-09-11,False
+JOB-013,Product Manager,Product,2025-04-20,False
+JOB-014,Marketing Analyst,Marketing,2025-03-10,False
+JOB-015,Marketing Analyst,Marketing,2025-10-02,False
+JOB-016,CS Associate,Customer Success,2025-01-15,False
+JOB-017,Data Analyst,Data,2025-02-15,True
+JOB-018,CS Manager,Customer Success,2025-05-30,False
+JOB-019,Product Manager,Product,2025-09-21,False
+JOB-020,CS Associate,Customer Success,2025-06-14,False
+JOB-021,Account Executive,Sales,2025-05-02,False
+JOB-022,Sales Manager,Sales,2025-01-04,False
+JOB-023,Backend Engineer,Engineering,2025-11-07,True
+JOB-024,Product Manager,Product,2025-03-06,False
+JOB-025,Product Analyst,Product,2025-06-06,False
+JOB-026,QA Engineer,Engineering,2025-09-23,True
+JOB-027,CS Associate,Customer Success,2025-06-20,False
+JOB-028,Sales Manager,Sales,2025-10-09,False
+JOB-029,Account Executive,Sales,2025-10-28,False
+JOB-030,Content Marketer,Marketing,2025-07-24,False

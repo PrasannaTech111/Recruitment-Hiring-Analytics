@@ -1,0 +1,566 @@
+AppID,Name,Email,JobID,DateApplied,Channel,Score,Hired
+408,Candidate 408,candidate408@mailbox.com,JOB-011,23/07/2025,Job-Board,72.4,N
+184,Candidate 184,candidate184@mailbox.com,JOB-005,01/07/2025,JobBoard,68.4,N
+702,Candidate 702,candidate702@mailbox.com,JOB-019,05/10/2025,Job-Board,55.1,N
+62,Candidate 62,candidate62@mailbox.com,JOB-002,13/09/2025,AGENCY,46.0,N
+717,Candidate 717,,JOB-019,29/10/2025,LinkedIn ,67.5,N
+520,Candidate 520,candidate520@mailbox.com,JOB-015,29/10/2025,LinkedIn ,60.9,N
+288,Candidate 288,candidate288@mailbox.com,JOB-007,17/10/2025,Job-Board,49.3,N
+364,Candidate 364,candidate364@mailbox.com,JOB-010,23/07/2025,LINKEDIN,84.7,N
+1011,Candidate 1011,candidate1011@mailbox.com,JOB-026,06/10/2025,campus drive,51.7,N
+388,Candidate 388,candidate388@mailbox.com,JOB-011,13/07/2025,linkedin,49.4,N
+557,Candidate 557,candidate557@mailbox.com,JOB-016,11/02/2025,JobBoard,35.4,N
+698,Candidate 698,candidate698@mailbox.com,JOB-019,08/10/2025,job board,68.9,N
+865,Candidate 865,candidate865@mailbox.com,JOB-022,14/02/2025,Career_Site,52.3,N
+983,Candidate 983,candidate983@mailbox.com,JOB-025,20/07/2025,AGENCY,38.7,N
+967,Candidate 967,candidate967@mailbox.com,JOB-024,24/03/2025,LINKEDIN,60.9,Y
+368,Candidate 368,candidate368@mailbox.com,JOB-010,14/07/2025,referral,90.6,N
+741,Candidate 741,candidate741@mailbox.com,JOB-019,14/10/2025,job board,74.9,N
+1190,Candidate 1190,candidate1190@mailbox.com,JOB-029,29/10/2025,career site,62.2,N
+993,Candidate 993,candidate993@mailbox.com,JOB-025,09/06/2025,linkedin,57.4,N
+772,Candidate 772,candidate772@mailbox.com,JOB-020,14/06/2025,Campus-Drive,96.8,Y
+950,Candidate 950,candidate950@mailbox.com,JOB-024,31/03/2025,AGENCY,44.6,N
+454,Candidate 454,candidate454@mailbox.com,JOB-013,03/06/2025,LINKEDIN,72.7,Y
+323,Candidate 323,candidate323@mailbox.com,JOB-009,20/11/2025,agency,52.7,N
+697,Candidate 697,candidate697@mailbox.com,JOB-019,07/10/2025,LINKEDIN,69.6,Y
+406,Candidate 406,candidate406@mailbox.com,JOB-011,29/06/2025,JobBoard,49.2,N
+1102,Candidate 1102,candidate1102@mailbox.com,JOB-027,20/07/2025,LINKEDIN,43.6,N
+910,Candidate 910,candidate910@mailbox.com,JOB-023,20/11/2025,Job-Board,71.6,N
+403,Candidate 403,candidate403@mailbox.com,JOB-011,06/07/2025,career site,74.3,N
+47,Candidate 47,candidate47@mailbox.com,JOB-002,12/10/2025,career site,59.2,N
+356,Candidate 356,candidate356@mailbox.com,JOB-010,02/07/2025,JobBoard,72.0,N
+21,Candidate 21,candidate21@mailbox.com,JOB-001,25/08/2025,agency,40.1,N
+400,Candidate 400,candidate400@mailbox.com,JOB-011,26/06/2025,career site,84.8,N
+1035,Candidate 1035,candidate1035@mailbox.com,JOB-026,06/10/2025,campus drive,41.9,N
+872,Candidate 872,candidate872@mailbox.com,JOB-022,08/01/2025,linkedin,86.8,Y
+412,Candidate 412,candidate412@mailbox.com,JOB-012,07/10/2025,career site,72.0,N
+485,Candidate 485,,JOB-014,17/04/2025,agency,59.5,N
+376,Candidate 376,candidate376@mailbox.com,JOB-010,13/07/2025,LINKEDIN,73.3,N
+488,Candidate 488,candidate488@mailbox.com,JOB-014,10/03/2025,JobBoard,57.1,N
+48,Candidate 48,candidate48@mailbox.com,JOB-002,01/10/2025,agency,79.4,N
+558,Candidate 558,candidate558@mailbox.com,JOB-016,18/02/2025,JobBoard,70.6,N
+399,Candidate 399,candidate399@mailbox.com,JOB-011,23/06/2025,Campus-Drive,64.3,N
+1073,Candidate 1073,candidate1073@mailbox.com,JOB-027,21/07/2025,AGENCY,42.9,N
+915,Candidate 915,candidate915@mailbox.com,JOB-023,14/12/2025,linkedin,48.1,N
+1045,Candidate 1045,candidate1045@mailbox.com,JOB-026,18/10/2025,job board,76.9,N
+1039,Candidate 1039,,JOB-026,02/11/2025,job board,62.4,N
+1222,Candidate 1222,candidate1222@mailbox.com,JOB-029,28/10/2025,Career_Site,37.8,N
+600,Candidate 600,candidate600@mailbox.com,JOB-016,12/02/2025,LINKEDIN,67.5,N
+738,Candidate 738,candidate738@mailbox.com,JOB-019,08/10/2025,LinkedIn ,62.7,N
+966,Candidate 966,candidate966@mailbox.com,JOB-024,10/04/2025,referral,68.5,N
+712,Candidate 712,candidate712@mailbox.com,JOB-019,07/10/2025,AGENCY,54.0,N
+1125,Candidate 1125,candidate1125@mailbox.com,JOB-028,14/10/2025,linkedin,72.5,N
+683,Candidate 683,candidate683@mailbox.com,JOB-018,30/06/2025,LinkedIn ,65.8,N
+615,Candidate 615,candidate615@mailbox.com,JOB-017,23/02/2025,LinkedIn ,92.6,N
+1093,Candidate 1093,candidate1093@mailbox.com,JOB-027,20/06/2025,linkedin,79.4,N
+843,Candidate 843,candidate843@mailbox.com,JOB-021,12/05/2025,LinkedIn ,50.7,N
+329,Candidate 329,candidate329@mailbox.com,JOB-009,22/12/2025,referral,89.4,N
+550,Candidate 550,candidate550@mailbox.com,JOB-016,16/01/2025,LINKEDIN,46.2,N
+264,Candidate 264,candidate264@mailbox.com,JOB-007,02/10/2025,referral,67.4,N
+503,Candidate 503,,JOB-015,04/11/2025,job board,67.1,N
+718,Candidate 718,,JOB-019,11/10/2025,Job-Board,44.8,N
+934,Candidate 934,candidate934@mailbox.com,JOB-024,15/04/2025,career site,50.9,N
+739,Candidate 739,candidate739@mailbox.com,JOB-019,02/10/2025,LinkedIn ,84.5,Y
+1230,Candidate 1230,,JOB-030,11/08/2025,LINKEDIN,67.7,Y
+1144,Candidate 1144,,JOB-028,20/11/2025,career site,79.2,N
+553,Candidate 553,candidate553@mailbox.com,JOB-016,21/01/2025,LINKEDIN,59.8,N
+432,Candidate 432,candidate432@mailbox.com,JOB-012,08/10/2025,LinkedIn ,66.3,N
+918,Candidate 918,candidate918@mailbox.com,JOB-023,23/11/2025,Job-Board,39.1,N
+531,Candidate 531,candidate531@mailbox.com,JOB-015,23/10/2025,LINKEDIN,59.0,N
+366,Candidate 366,candidate366@mailbox.com,JOB-010,29/06/2025,Job-Board,58.1,N
+269,Candidate 269,candidate269@mailbox.com,JOB-007,27/09/2025,Career_Site,32.3,N
+398,Candidate 398,candidate398@mailbox.com,JOB-011,02/07/2025,LINKEDIN,54.7,N
+281,Candidate 281,candidate281@mailbox.com,JOB-007,08/10/2025,LinkedIn ,43.8,N
+274,Candidate 274,candidate274@mailbox.com,JOB-007,08/10/2025,referral,71.4,N
+1112,Candidate 1112,candidate1112@mailbox.com,JOB-027,24/06/2025,Job-Board,34.8,N
+810,Candidate 810,candidate810@mailbox.com,JOB-021,18/05/2025,career site,55.5,N
+626,Candidate 626,,JOB-017,28/02/2025,career site,42.0,N
+824,Candidate 824,,JOB-021,11/06/2025,campus drive,55.8,Y
+8,Candidate 8,candidate8@mailbox.com,JOB-001,31/08/2025,LinkedIn ,63.3,N
+249,Candidate 249,candidate249@mailbox.com,JOB-007,06/10/2025,linkedin,75.1,N
+530,Candidate 530,candidate530@mailbox.com,JOB-015,06/10/2025,career site,68.3,N
+812,Candidate 812,,JOB-021,09/05/2025,job board,69.4,N
+927,Candidate 927,candidate927@mailbox.com,JOB-024,21/03/2025,linkedin,69.9,N
+923,Candidate 923,candidate923@mailbox.com,JOB-023,23/11/2025,Career_Site,41.1,N
+945,Candidate 945,candidate945@mailbox.com,JOB-024,08/04/2025,LinkedIn ,65.3,N
+780,Candidate 780,candidate780@mailbox.com,JOB-020,25/06/2025,LinkedIn ,58.5,N
+1092,Candidate 1092,candidate1092@mailbox.com,JOB-027,22/07/2025,career site,68.1,Y
+344,Candidate 344,,JOB-009,30/11/2025,Campus-Drive,69.2,Y
+324,Candidate 324,candidate324@mailbox.com,JOB-009,20/12/2025,LINKEDIN,81.5,N
+306,Candidate 306,candidate306@mailbox.com,JOB-008,02/05/2025,job board,55.1,N
+813,Candidate 813,candidate813@mailbox.com,JOB-021,13/06/2025,Career_Site,33.0,N
+1066,Candidate 1066,candidate1066@mailbox.com,JOB-027,10/07/2025,LinkedIn ,72.2,N
+582,Candidate 582,candidate582@mailbox.com,JOB-016,09/02/2025,Referral ,78.5,N
+128,Candidate 128,candidate128@mailbox.com,JOB-003,05/02/2025,Referral ,70.0,N
+241,Candidate 241,candidate241@mailbox.com,JOB-006,26/10/2025,LINKEDIN,69.4,N
+458,Candidate 458,candidate458@mailbox.com,JOB-013,30/04/2025,career site,66.0,N
+294,Candidate 294,candidate294@mailbox.com,JOB-008,09/05/2025,job board,68.5,N
+1068,Candidate 1068,candidate1068@mailbox.com,JOB-027,02/08/2025,Career_Site,87.7,N
+533,Candidate 533,candidate533@mailbox.com,JOB-015,20/10/2025,job board,57.4,N
+147,Candidate 147,candidate147@mailbox.com,JOB-004,15/11/2025,JobBoard,72.5,N
+401,Candidate 401,,JOB-011,13/06/2025,Referral ,58.9,N
+362,Candidate 362,candidate362@mailbox.com,JOB-010,02/07/2025,job board,58.3,N
+69,Candidate 69,candidate69@mailbox.com,JOB-002,07/10/2025,AGENCY,73.2,N
+1241,Candidate 1241,,JOB-030,24/07/2025,campus drive,73.2,N
+575,Candidate 575,candidate575@mailbox.com,JOB-016,28/01/2025,linkedin,73.3,Y
+142,Candidate 142,candidate142@mailbox.com,JOB-004,09/11/2025,job board,52.5,N
+189,Candidate 189,candidate189@mailbox.com,JOB-005,20/07/2025,LinkedIn ,61.6,Y
+350,Candidate 350,candidate350@mailbox.com,JOB-009,26/12/2025,LINKEDIN,56.2,N
+978,Candidate 978,candidate978@mailbox.com,JOB-025,14/07/2025,Referral ,62.2,N
+375,Candidate 375,candidate375@mailbox.com,JOB-010,25/06/2025,Career_Site,60.9,N
+1002,Candidate 1002,candidate1002@mailbox.com,JOB-026,11/10/2025,referral,76.8,N
+814,Candidate 814,candidate814@mailbox.com,JOB-021,12/06/2025,Career_Site,62.5,N
+1043,Candidate 1043,candidate1043@mailbox.com,JOB-026,03/11/2025,LINKEDIN,89.5,N
+68,Candidate 68,candidate68@mailbox.com,JOB-002,11/10/2025,Career_Site,64.6,N
+1128,Candidate 1128,candidate1128@mailbox.com,JOB-028,12/11/2025,JobBoard,39.1,N
+200,Candidate 200,candidate200@mailbox.com,JOB-006,20/09/2025,JobBoard,42.7,N
+917,Candidate 917,candidate917@mailbox.com,JOB-023,26/11/2025,Job-Board,53.3,N
+103,Candidate 103,candidate103@mailbox.com,JOB-003,24/02/2025,referral,76.0,N
+1198,Candidate 1198,candidate1198@mailbox.com,JOB-029,20/11/2025,Career_Site,49.8,N
+284,Candidate 284,candidate284@mailbox.com,JOB-007,27/10/2025,career site,81.6,N
+894,Candidate 894,candidate894@mailbox.com,JOB-023,13/11/2025,JobBoard,56.2,N
+1006,Candidate 1006,candidate1006@mailbox.com,JOB-026,18/10/2025,Referral ,61.3,N
+887,Candidate 887,candidate887@mailbox.com,JOB-022,11/01/2025,Job-Board,54.9,N
+16,Candidate 16,,JOB-001,07/08/2025,Job-Board,53.7,N
+1015,Candidate 1015,candidate1015@mailbox.com,JOB-026,12/10/2025,LinkedIn ,45.9,N
+183,Candidate 183,candidate183@mailbox.com,JOB-005,04/07/2025,referral,58.4,N
+286,Candidate 286,candidate286@mailbox.com,JOB-007,05/10/2025,AGENCY,45.3,N
+946,Candidate 946,candidate946@mailbox.com,JOB-024,05/04/2025,Referral ,93.9,N
+481,Candidate 481,candidate481@mailbox.com,JOB-014,21/04/2025,job board,53.8,N
+227,Candidate 227,candidate227@mailbox.com,JOB-006,16/09/2025,LINKEDIN,87.6,N
+880,Candidate 880,candidate880@mailbox.com,JOB-022,25/01/2025,AGENCY,57.9,N
+616,Candidate 616,candidate616@mailbox.com,JOB-017,28/03/2025,job board,62.3,N
+998,Candidate 998,candidate998@mailbox.com,JOB-026,07/10/2025,referral,76.4,N
+72,Candidate 72,,JOB-002,25/09/2025,JobBoard,67.5,N
+100,Candidate 100,candidate100@mailbox.com,JOB-003,04/02/2025,LINKEDIN,66.3,Y
+944,Candidate 944,,JOB-024,27/03/2025,Job-Board,64.5,N
+705,Candidate 705,candidate705@mailbox.com,JOB-019,07/10/2025,Campus-Drive,43.7,N
+84,Candidate 84,candidate84@mailbox.com,JOB-003,22/02/2025,JobBoard,36.7,N
+670,Candidate 670,candidate670@mailbox.com,JOB-018,27/06/2025,LINKEDIN,86.3,Y
+236,Candidate 236,candidate236@mailbox.com,JOB-006,14/10/2025,JobBoard,57.4,Y
+404,Candidate 404,candidate404@mailbox.com,JOB-011,25/06/2025,JobBoard,88.8,Y
+138,Candidate 138,candidate138@mailbox.com,JOB-004,26/10/2025,linkedin,80.6,N
+59,Candidate 59,candidate59@mailbox.com,JOB-002,17/09/2025,LinkedIn ,69.5,N
+357,Candidate 357,candidate357@mailbox.com,JOB-010,23/06/2025,job board,75.9,N
+380,Candidate 380,candidate380@mailbox.com,JOB-011,19/06/2025,job board,73.4,N
+901,Candidate 901,candidate901@mailbox.com,JOB-023,06/12/2025,linkedin,70.6,N
+523,Candidate 523,candidate523@mailbox.com,JOB-015,06/10/2025,LinkedIn ,65.8,N
+469,Candidate 469,candidate469@mailbox.com,JOB-013,05/05/2025,JobBoard,52.1,N
+1212,Candidate 1212,candidate1212@mailbox.com,JOB-029,22/11/2025,Career_Site,63.9,N
+1146,Candidate 1146,candidate1146@mailbox.com,JOB-028,12/11/2025,career site,75.1,N
+1049,Candidate 1049,candidate1049@mailbox.com,JOB-027,16/07/2025,linkedin,71.0,Y
+545,Candidate 545,candidate545@mailbox.com,JOB-016,20/02/2025,job board,51.5,N
+836,Candidate 836,candidate836@mailbox.com,JOB-021,05/05/2025,LINKEDIN,57.1,N
+71,Candidate 71,candidate71@mailbox.com,JOB-002,19/09/2025,LinkedIn ,79.0,N
+266,Candidate 266,candidate266@mailbox.com,JOB-007,19/10/2025,job board,48.2,N
+847,Candidate 847,candidate847@mailbox.com,JOB-021,16/05/2025,linkedin,76.5,N
+1103,Candidate 1103,candidate1103@mailbox.com,JOB-027,11/07/2025,Referral ,94.6,N
+67,Candidate 67,candidate67@mailbox.com,JOB-002,20/10/2025,Job-Board,51.1,N
+1078,Candidate 1078,candidate1078@mailbox.com,JOB-027,28/06/2025,job board,65.7,N
+953,Candidate 953,candidate953@mailbox.com,JOB-024,13/04/2025,linkedin,62.9,N
+694,Candidate 694,candidate694@mailbox.com,JOB-019,25/10/2025,job board,53.3,N
+182,Candidate 182,candidate182@mailbox.com,JOB-005,05/07/2025,LINKEDIN,60.5,N
+102,Candidate 102,candidate102@mailbox.com,JOB-003,21/02/2025,LINKEDIN,72.7,N
+547,Candidate 547,candidate547@mailbox.com,JOB-016,27/01/2025,JobBoard,59.9,N
+1234,Candidate 1234,candidate1234@mailbox.com,JOB-030,30/07/2025,Career_Site,85.0,N
+465,Candidate 465,candidate465@mailbox.com,JOB-013,15/05/2025,job board,56.0,N
+213,Candidate 213,candidate213@mailbox.com,JOB-006,26/09/2025,linkedin,58.8,N
+660,Candidate 660,candidate660@mailbox.com,JOB-018,15/06/2025,career site,70.5,N
+822,Candidate 822,candidate822@mailbox.com,JOB-021,07/05/2025,LINKEDIN,51.7,Y
+1031,Candidate 1031,candidate1031@mailbox.com,JOB-026,29/09/2025,Campus-Drive,70.9,N
+1148,Candidate 1148,candidate1148@mailbox.com,JOB-028,03/11/2025,LINKEDIN,65.4,N
+1173,Candidate 1173,candidate1173@mailbox.com,JOB-028,10/10/2025,linkedin,81.9,Y
+120,Candidate 120,candidate120@mailbox.com,JOB-003,04/02/2025,Career_Site,49.5,N
+559,Candidate 559,,JOB-016,16/01/2025,campus drive,55.6,N
+240,Candidate 240,candidate240@mailbox.com,JOB-006,25/10/2025,Career_Site,79.6,N
+1213,Candidate 1213,candidate1213@mailbox.com,JOB-029,16/11/2025,linkedin,75.3,N
+1053,Candidate 1053,candidate1053@mailbox.com,JOB-027,08/07/2025,career site,61.8,N
+1079,Candidate 1079,candidate1079@mailbox.com,JOB-027,04/07/2025,career site,59.9,N
+932,Candidate 932,candidate932@mailbox.com,JOB-024,14/03/2025,Career_Site,59.6,Y
+1037,Candidate 1037,candidate1037@mailbox.com,JOB-026,18/10/2025,LINKEDIN,65.2,Y
+857,Candidate 857,candidate857@mailbox.com,JOB-022,24/01/2025,Job-Board,48.0,N
+437,Candidate 437,candidate437@mailbox.com,JOB-013,01/05/2025,linkedin,42.6,N
+22,Candidate 22,candidate22@mailbox.com,JOB-001,18/09/2025,LINKEDIN,55.3,N
+233,Candidate 233,candidate233@mailbox.com,JOB-006,14/09/2025,job board,54.6,N
+487,Candidate 487,candidate487@mailbox.com,JOB-014,18/03/2025,LINKEDIN,91.8,N
+482,Candidate 482,candidate482@mailbox.com,JOB-014,18/04/2025,Job-Board,71.9,N
+386,Candidate 386,candidate386@mailbox.com,JOB-011,27/07/2025,linkedin,76.0,Y
+830,Candidate 830,candidate830@mailbox.com,JOB-021,07/05/2025,career site,55.4,N
+319,Candidate 319,candidate319@mailbox.com,JOB-008,13/04/2025,Career_Site,71.5,N
+280,Candidate 280,,JOB-007,29/09/2025,job board,85.9,N
+1246,Candidate 1246,,JOB-030,06/09/2025,JobBoard,62.2,N
+46,Candidate 46,,JOB-002,14/10/2025,Career_Site,26.4,N
+817,Candidate 817,candidate817@mailbox.com,JOB-021,05/05/2025,referral,68.2,N
+285,Candidate 285,candidate285@mailbox.com,JOB-007,22/09/2025,Campus-Drive,56.8,N
+334,Candidate 334,,JOB-009,18/12/2025,referral,59.0,N
+130,Candidate 130,candidate130@mailbox.com,JOB-004,09/11/2025,job board,57.1,N
+159,Candidate 159,candidate159@mailbox.com,JOB-004,12/11/2025,linkedin,40.2,N
+1047,Candidate 1047,candidate1047@mailbox.com,JOB-027,28/07/2025,career site,81.2,N
+898,Candidate 898,,JOB-023,09/12/2025,Career_Site,59.8,Y
+1124,Candidate 1124,candidate1124@mailbox.com,JOB-028,07/11/2025,linkedin,64.0,N
+659,Candidate 659,,JOB-018,11/07/2025,linkedin,66.1,N
+1227,Candidate 1227,candidate1227@mailbox.com,JOB-029,26/11/2025,LinkedIn ,75.1,Y
+1101,Candidate 1101,candidate1101@mailbox.com,JOB-027,20/06/2025,linkedin,54.3,N
+650,Candidate 650,candidate650@mailbox.com,JOB-017,11/03/2025,campus drive,62.5,N
+389,Candidate 389,candidate389@mailbox.com,JOB-011,13/07/2025,Referral ,47.4,Y
+271,Candidate 271,candidate271@mailbox.com,JOB-007,12/10/2025,referral,80.8,Y
+127,Candidate 127,,JOB-003,04/02/2025,linkedin,71.3,N
+844,Candidate 844,,JOB-021,04/05/2025,LINKEDIN,53.2,N
+231,Candidate 231,candidate231@mailbox.com,JOB-006,03/10/2025,campus drive,57.1,N
+730,Candidate 730,candidate730@mailbox.com,JOB-019,03/11/2025,referral,65.3,N
+1085,Candidate 1085,candidate1085@mailbox.com,JOB-027,29/06/2025,career site,73.8,N
+771,Candidate 771,candidate771@mailbox.com,JOB-020,16/06/2025,career site,68.1,N
+1196,Candidate 1196,candidate1196@mailbox.com,JOB-029,10/12/2025,referral,98.0,N
+333,Candidate 333,candidate333@mailbox.com,JOB-009,23/12/2025,Career_Site,37.2,N
+985,Candidate 985,candidate985@mailbox.com,JOB-025,02/07/2025,LinkedIn ,84.4,N
+1077,Candidate 1077,candidate1077@mailbox.com,JOB-027,24/07/2025,campus drive,56.8,N
+489,Candidate 489,candidate489@mailbox.com,JOB-014,13/04/2025,career site,36.3,N
+105,Candidate 105,candidate105@mailbox.com,JOB-003,03/02/2025,job board,78.4,N
+158,Candidate 158,candidate158@mailbox.com,JOB-004,27/10/2025,LINKEDIN,44.8,N
+862,Candidate 862,candidate862@mailbox.com,JOB-022,10/02/2025,JobBoard,60.8,N
+835,Candidate 835,candidate835@mailbox.com,JOB-021,13/06/2025,linkedin,88.3,Y
+478,Candidate 478,candidate478@mailbox.com,JOB-014,20/03/2025,JobBoard,53.7,N
+1175,Candidate 1175,candidate1175@mailbox.com,JOB-028,09/10/2025,referral,66.0,N
+696,Candidate 696,candidate696@mailbox.com,JOB-019,28/10/2025,LinkedIn ,78.8,N
+1013,Candidate 1013,candidate1013@mailbox.com,JOB-026,11/10/2025,job board,56.5,N
+38,Candidate 38,candidate38@mailbox.com,JOB-002,15/10/2025,agency,47.0,N
+541,Candidate 541,candidate541@mailbox.com,JOB-015,27/10/2025,JobBoard,73.1,N
+594,Candidate 594,candidate594@mailbox.com,JOB-016,08/02/2025,linkedin,45.8,N
+902,Candidate 902,candidate902@mailbox.com,JOB-023,14/12/2025,AGENCY,49.5,N
+316,Candidate 316,,JOB-008,13/04/2025,LINKEDIN,80.9,N
+117,Candidate 117,,JOB-003,21/01/2025,linkedin,69.2,N
+92,Candidate 92,candidate92@mailbox.com,JOB-003,27/01/2025,referral,56.9,N
+514,Candidate 514,candidate514@mailbox.com,JOB-015,02/11/2025,career site,67.0,N
+860,Candidate 860,candidate860@mailbox.com,JOB-022,22/01/2025,AGENCY,49.6,N
+565,Candidate 565,candidate565@mailbox.com,JOB-016,17/01/2025,agency,52.9,N
+819,Candidate 819,,JOB-021,06/06/2025,job board,35.2,N
+850,Candidate 850,,JOB-022,22/01/2025,AGENCY,30.2,N
+1005,Candidate 1005,,JOB-026,27/10/2025,Career_Site,80.6,N
+652,Candidate 652,,JOB-017,26/03/2025,LINKEDIN,50.0,N
+91,Candidate 91,candidate91@mailbox.com,JOB-003,24/02/2025,JobBoard,57.0,N
+625,Candidate 625,candidate625@mailbox.com,JOB-017,15/02/2025,LinkedIn ,50.3,N
+734,Candidate 734,candidate734@mailbox.com,JOB-019,02/11/2025,campus drive,67.2,Y
+302,Candidate 302,candidate302@mailbox.com,JOB-008,31/03/2025,LinkedIn ,69.7,N
+273,Candidate 273,candidate273@mailbox.com,JOB-007,23/10/2025,AGENCY,55.7,N
+796,Candidate 796,candidate796@mailbox.com,JOB-021,12/06/2025,LinkedIn ,82.0,N
+471,Candidate 471,,JOB-014,23/03/2025,linkedin,46.0,N
+170,Candidate 170,candidate170@mailbox.com,JOB-005,22/07/2025,LinkedIn ,93.3,Y
+987,Candidate 987,candidate987@mailbox.com,JOB-025,02/07/2025,job board,63.4,N
+929,Candidate 929,candidate929@mailbox.com,JOB-024,31/03/2025,job board,62.5,N
+620,Candidate 620,candidate620@mailbox.com,JOB-017,16/03/2025,Job-Board,52.1,N
+681,Candidate 681,candidate681@mailbox.com,JOB-018,11/07/2025,AGENCY,70.8,N
+641,Candidate 641,candidate641@mailbox.com,JOB-017,23/02/2025,LinkedIn ,36.8,N
+1041,Candidate 1041,,JOB-026,22/10/2025,Career_Site,90.4,N
+664,Candidate 664,candidate664@mailbox.com,JOB-018,24/06/2025,JobBoard,84.9,N
+1172,Candidate 1172,candidate1172@mailbox.com,JOB-028,13/11/2025,Referral ,74.6,N
+881,Candidate 881,candidate881@mailbox.com,JOB-022,09/01/2025,referral,95.3,N
+287,Candidate 287,candidate287@mailbox.com,JOB-007,01/10/2025,agency,69.8,N
+1097,Candidate 1097,candidate1097@mailbox.com,JOB-027,24/06/2025,Job-Board,30.5,N
+745,Candidate 745,candidate745@mailbox.com,JOB-019,27/09/2025,job board,55.9,N
+522,Candidate 522,,JOB-015,04/10/2025,JobBoard,54.5,N
+310,Candidate 310,candidate310@mailbox.com,JOB-008,05/04/2025,JobBoard,45.7,Y
+348,Candidate 348,candidate348@mailbox.com,JOB-009,30/11/2025,Career_Site,59.4,N
+336,Candidate 336,candidate336@mailbox.com,JOB-009,28/11/2025,LINKEDIN,89.2,N
+1119,Candidate 1119,candidate1119@mailbox.com,JOB-028,18/11/2025,LINKEDIN,69.9,Y
+224,Candidate 224,candidate224@mailbox.com,JOB-006,07/10/2025,AGENCY,51.1,N
+797,Candidate 797,candidate797@mailbox.com,JOB-021,27/05/2025,Career_Site,75.9,Y
+214,Candidate 214,candidate214@mailbox.com,JOB-006,22/09/2025,JobBoard,59.5,N
+924,Candidate 924,candidate924@mailbox.com,JOB-024,15/03/2025,agency,45.8,N
+61,Candidate 61,candidate61@mailbox.com,JOB-002,05/10/2025,agency,55.2,N
+1195,Candidate 1195,candidate1195@mailbox.com,JOB-029,08/11/2025,LinkedIn ,43.4,N
+1143,Candidate 1143,candidate1143@mailbox.com,JOB-028,22/10/2025,JobBoard,80.2,N
+569,Candidate 569,candidate569@mailbox.com,JOB-016,15/02/2025,JobBoard,65.5,N
+493,Candidate 493,candidate493@mailbox.com,JOB-014,20/04/2025,JobBoard,55.0,N
+1,Candidate 1,candidate1@mailbox.com,JOB-001,09/09/2025,linkedin,77.0,N
+1238,Candidate 1238,candidate1238@mailbox.com,JOB-030,27/08/2025,agency,40.2,N
+1164,Candidate 1164,,JOB-028,17/10/2025,agency,49.3,Y
+995,Candidate 995,candidate995@mailbox.com,JOB-025,05/07/2025,JobBoard,86.5,N
+1028,Candidate 1028,,JOB-026,20/10/2025,linkedin,42.3,N
+591,Candidate 591,candidate591@mailbox.com,JOB-016,01/02/2025,career site,85.0,N
+1042,Candidate 1042,candidate1042@mailbox.com,JOB-026,26/09/2025,linkedin,56.7,Y
+34,Candidate 34,candidate34@mailbox.com,JOB-002,20/09/2025,agency,61.6,N
+1226,Candidate 1226,,JOB-029,29/10/2025,linkedin,81.4,N
+954,Candidate 954,candidate954@mailbox.com,JOB-024,18/03/2025,Career_Site,64.1,N
+997,Candidate 997,candidate997@mailbox.com,JOB-025,04/07/2025,LinkedIn ,61.9,N
+1007,Candidate 1007,candidate1007@mailbox.com,JOB-026,23/09/2025,campus drive,65.4,N
+456,Candidate 456,candidate456@mailbox.com,JOB-013,27/05/2025,campus drive,76.3,N
+328,Candidate 328,candidate328@mailbox.com,JOB-009,14/12/2025,LinkedIn ,69.8,N
+580,Candidate 580,candidate580@mailbox.com,JOB-016,28/02/2025,job board,54.3,N
+1019,Candidate 1019,candidate1019@mailbox.com,JOB-026,03/10/2025,LinkedIn ,67.7,N
+820,Candidate 820,candidate820@mailbox.com,JOB-021,24/05/2025,campus drive,74.3,N
+854,Candidate 854,candidate854@mailbox.com,JOB-022,19/01/2025,AGENCY,79.0,N
+782,Candidate 782,candidate782@mailbox.com,JOB-020,18/07/2025,LINKEDIN,50.6,N
+642,Candidate 642,candidate642@mailbox.com,JOB-017,20/03/2025,job board,63.4,N
+708,Candidate 708,candidate708@mailbox.com,JOB-019,01/10/2025,career site,51.2,N
+889,Candidate 889,candidate889@mailbox.com,JOB-022,10/02/2025,LINKEDIN,58.5,N
+828,Candidate 828,,JOB-021,29/05/2025,LinkedIn ,50.2,N
+762,Candidate 762,candidate762@mailbox.com,JOB-020,13/07/2025,LinkedIn ,46.5,N
+764,Candidate 764,,JOB-020,27/07/2025,LINKEDIN,65.2,Y
+963,Candidate 963,candidate963@mailbox.com,JOB-024,25/03/2025,job board,51.0,N
+415,Candidate 415,candidate415@mailbox.com,JOB-012,22/10/2025,JobBoard,43.9,N
+198,Candidate 198,candidate198@mailbox.com,JOB-006,17/10/2025,career site,62.4,N
+572,Candidate 572,candidate572@mailbox.com,JOB-016,02/02/2025,JobBoard,34.5,N
+981,Candidate 981,candidate981@mailbox.com,JOB-025,21/06/2025,Job-Board,56.7,N
+129,Candidate 129,candidate129@mailbox.com,JOB-004,18/11/2025,job board,56.9,N
+1054,Candidate 1054,candidate1054@mailbox.com,JOB-027,24/07/2025,career site,73.3,Y
+282,Candidate 282,candidate282@mailbox.com,JOB-007,27/10/2025,Career_Site,60.0,Y
+201,Candidate 201,candidate201@mailbox.com,JOB-006,22/10/2025,Job-Board,46.5,N
+509,Candidate 509,candidate509@mailbox.com,JOB-015,22/10/2025,Job-Board,59.8,N
+991,Candidate 991,candidate991@mailbox.com,JOB-025,19/06/2025,agency,41.9,N
+1236,Candidate 1236,candidate1236@mailbox.com,JOB-030,30/07/2025,Career_Site,67.3,N
+787,Candidate 787,candidate787@mailbox.com,JOB-021,31/05/2025,Job-Board,80.7,Y
+149,Candidate 149,candidate149@mailbox.com,JOB-004,05/11/2025,referral,76.4,N
+611,Candidate 611,candidate611@mailbox.com,JOB-016,28/01/2025,JobBoard,56.2,N
+1110,Candidate 1110,candidate1110@mailbox.com,JOB-027,25/07/2025,job board,58.2,N
+66,Candidate 66,candidate66@mailbox.com,JOB-002,18/10/2025,linkedin,77.0,N
+930,Candidate 930,candidate930@mailbox.com,JOB-024,15/04/2025,JobBoard,44.8,N
+474,Candidate 474,candidate474@mailbox.com,JOB-014,15/04/2025,Job-Board,52.6,N
+505,Candidate 505,candidate505@mailbox.com,JOB-015,03/11/2025,Referral ,75.1,N
+272,Candidate 272,candidate272@mailbox.com,JOB-007,15/10/2025,career site,84.8,N
+144,Candidate 144,candidate144@mailbox.com,JOB-004,24/10/2025,AGENCY,89.9,N
+834,Candidate 834,candidate834@mailbox.com,JOB-021,07/05/2025,linkedin,79.8,N
+331,Candidate 331,candidate331@mailbox.com,JOB-009,22/12/2025,AGENCY,39.6,N
+581,Candidate 581,candidate581@mailbox.com,JOB-016,15/02/2025,campus drive,49.2,N
+613,Candidate 613,,JOB-017,24/03/2025,LINKEDIN,75.7,N
+644,Candidate 644,candidate644@mailbox.com,JOB-017,22/03/2025,Career_Site,70.4,N
+87,Candidate 87,candidate87@mailbox.com,JOB-003,03/03/2025,Referral ,55.0,N
+165,Candidate 165,candidate165@mailbox.com,JOB-005,24/06/2025,referral,99.0,N
+1192,Candidate 1192,candidate1192@mailbox.com,JOB-029,26/11/2025,Job-Board,62.9,N
+1080,Candidate 1080,candidate1080@mailbox.com,JOB-027,24/07/2025,Campus-Drive,72.1,Y
+722,Candidate 722,,JOB-019,17/10/2025,Career_Site,75.3,N
+971,Candidate 971,candidate971@mailbox.com,JOB-024,29/03/2025,career site,79.0,N
+1179,Candidate 1179,candidate1179@mailbox.com,JOB-028,11/10/2025,Referral ,83.0,N
+461,Candidate 461,,JOB-013,27/04/2025,Job-Board,57.9,N
+194,Candidate 194,,JOB-006,13/09/2025,LINKEDIN,45.0,N
+1055,Candidate 1055,candidate1055@mailbox.com,JOB-027,30/07/2025,Job-Board,56.7,N
+420,Candidate 420,candidate420@mailbox.com,JOB-012,24/09/2025,job board,46.2,N
+109,Candidate 109,candidate109@mailbox.com,JOB-003,04/02/2025,referral,68.6,N
+1189,Candidate 1189,candidate1189@mailbox.com,JOB-029,17/11/2025,JobBoard,62.0,N
+172,Candidate 172,candidate172@mailbox.com,JOB-005,23/07/2025,AGENCY,61.9,N
+19,Candidate 19,,JOB-001,27/08/2025,Campus-Drive,63.1,N
+1062,Candidate 1062,candidate1062@mailbox.com,JOB-027,01/08/2025,LinkedIn ,75.8,N
+156,Candidate 156,candidate156@mailbox.com,JOB-004,05/11/2025,linkedin,99.0,N
+673,Candidate 673,candidate673@mailbox.com,JOB-018,09/07/2025,linkedin,58.3,N
+864,Candidate 864,candidate864@mailbox.com,JOB-022,07/01/2025,referral,79.3,N
+848,Candidate 848,,JOB-021,13/05/2025,linkedin,47.7,N
+596,Candidate 596,candidate596@mailbox.com,JOB-016,16/01/2025,LinkedIn ,71.1,N
+1209,Candidate 1209,candidate1209@mailbox.com,JOB-029,11/11/2025,LINKEDIN,60.5,Y
+972,Candidate 972,candidate972@mailbox.com,JOB-024,07/03/2025,job board,50.2,N
+497,Candidate 497,candidate497@mailbox.com,JOB-014,30/03/2025,Campus-Drive,55.7,N
+1200,Candidate 1200,,JOB-029,27/11/2025,Job-Board,68.2,N
+17,Candidate 17,,JOB-001,17/08/2025,LinkedIn ,35.2,N
+422,Candidate 422,candidate422@mailbox.com,JOB-012,11/10/2025,Campus-Drive,90.1,Y
+76,Candidate 76,candidate76@mailbox.com,JOB-002,27/09/2025,job board,38.6,N
+1126,Candidate 1126,candidate1126@mailbox.com,JOB-028,04/11/2025,Career_Site,61.6,N
+491,Candidate 491,candidate491@mailbox.com,JOB-014,04/04/2025,AGENCY,50.9,N
+904,Candidate 904,candidate904@mailbox.com,JOB-023,14/11/2025,career site,41.3,N
+746,Candidate 746,candidate746@mailbox.com,JOB-019,02/10/2025,job board,91.4,Y
+1040,Candidate 1040,candidate1040@mailbox.com,JOB-026,24/10/2025,referral,63.1,N
+320,Candidate 320,candidate320@mailbox.com,JOB-008,10/05/2025,LINKEDIN,61.6,N
+392,Candidate 392,candidate392@mailbox.com,JOB-011,26/06/2025,linkedin,55.8,N
+242,Candidate 242,candidate242@mailbox.com,JOB-007,11/10/2025,campus drive,67.1,N
+607,Candidate 607,candidate607@mailbox.com,JOB-016,12/02/2025,JobBoard,57.7,N
+612,Candidate 612,candidate612@mailbox.com,JOB-016,02/02/2025,linkedin,65.8,N
+725,Candidate 725,candidate725@mailbox.com,JOB-019,23/10/2025,Job-Board,61.1,Y
+585,Candidate 585,,JOB-016,22/01/2025,Job-Board,57.8,N
+371,Candidate 371,candidate371@mailbox.com,JOB-010,21/06/2025,LinkedIn ,64.2,N
+1030,Candidate 1030,candidate1030@mailbox.com,JOB-026,31/10/2025,agency,40.8,N
+322,Candidate 322,candidate322@mailbox.com,JOB-009,19/11/2025,Career_Site,45.2,N
+1142,Candidate 1142,candidate1142@mailbox.com,JOB-028,07/11/2025,career site,72.8,N
+826,Candidate 826,candidate826@mailbox.com,JOB-021,18/05/2025,career site,62.6,N
+1223,Candidate 1223,candidate1223@mailbox.com,JOB-029,20/11/2025,career site,93.9,N
+1140,Candidate 1140,,JOB-028,12/11/2025,Career_Site,42.5,N
+1048,Candidate 1048,candidate1048@mailbox.com,JOB-027,04/07/2025,JobBoard,77.2,N
+442,Candidate 442,candidate442@mailbox.com,JOB-013,17/05/2025,Job-Board,72.5,N
+90,Candidate 90,candidate90@mailbox.com,JOB-003,01/02/2025,JobBoard,43.3,N
+526,Candidate 526,candidate526@mailbox.com,JOB-015,30/10/2025,referral,85.3,N
+453,Candidate 453,candidate453@mailbox.com,JOB-013,03/06/2025,job board,69.5,N
+706,Candidate 706,candidate706@mailbox.com,JOB-019,09/10/2025,Career_Site,54.3,N
+83,Candidate 83,candidate83@mailbox.com,JOB-003,09/02/2025,Referral ,59.3,N
+720,Candidate 720,candidate720@mailbox.com,JOB-019,21/09/2025,AGENCY,46.0,N
+964,Candidate 964,candidate964@mailbox.com,JOB-024,06/03/2025,LinkedIn ,55.0,N
+989,Candidate 989,candidate989@mailbox.com,JOB-025,06/07/2025,JobBoard,49.5,N
+587,Candidate 587,candidate587@mailbox.com,JOB-016,25/01/2025,Career_Site,62.7,N
+195,Candidate 195,candidate195@mailbox.com,JOB-006,09/10/2025,referral,94.3,N
+252,Candidate 252,candidate252@mailbox.com,JOB-007,22/10/2025,referral,89.2,N
+871,Candidate 871,,JOB-022,21/01/2025,referral,67.4,N
+477,Candidate 477,candidate477@mailbox.com,JOB-014,06/04/2025,career site,69.2,N
+645,Candidate 645,candidate645@mailbox.com,JOB-017,31/03/2025,job board,62.6,N
+590,Candidate 590,candidate590@mailbox.com,JOB-016,15/01/2025,LINKEDIN,55.7,N
+1160,Candidate 1160,candidate1160@mailbox.com,JOB-028,20/10/2025,LINKEDIN,49.2,N
+312,Candidate 312,candidate312@mailbox.com,JOB-008,24/04/2025,LinkedIn ,53.1,N
+438,Candidate 438,,JOB-013,24/04/2025,linkedin,74.1,N
+1208,Candidate 1208,,JOB-029,26/11/2025,agency,51.0,N
+695,Candidate 695,candidate695@mailbox.com,JOB-019,28/10/2025,Campus-Drive,59.4,N
+956,Candidate 956,candidate956@mailbox.com,JOB-024,02/04/2025,Job-Board,60.8,N
+846,Candidate 846,candidate846@mailbox.com,JOB-021,19/05/2025,Job-Board,52.7,N
+622,Candidate 622,,JOB-017,13/03/2025,Job-Board,49.6,N
+506,Candidate 506,,JOB-015,22/10/2025,Referral ,67.5,N
+1123,Candidate 1123,candidate1123@mailbox.com,JOB-028,04/11/2025,career site,87.7,N
+419,Candidate 419,,JOB-012,02/10/2025,Campus-Drive,67.8,N
+578,Candidate 578,candidate578@mailbox.com,JOB-016,26/02/2025,Referral ,49.6,N
+499,Candidate 499,candidate499@mailbox.com,JOB-014,27/03/2025,LINKEDIN,86.0,N
+1131,Candidate 1131,candidate1131@mailbox.com,JOB-028,08/11/2025,Career_Site,51.5,N
+841,Candidate 841,candidate841@mailbox.com,JOB-021,19/05/2025,linkedin,64.4,N
+551,Candidate 551,candidate551@mailbox.com,JOB-016,03/02/2025,AGENCY,49.2,N
+556,Candidate 556,candidate556@mailbox.com,JOB-016,24/02/2025,JobBoard,47.0,N
+402,Candidate 402,candidate402@mailbox.com,JOB-011,22/07/2025,LinkedIn ,93.0,N
+543,Candidate 543,candidate543@mailbox.com,JOB-015,06/10/2025,JobBoard,65.1,N
+352,Candidate 352,candidate352@mailbox.com,JOB-010,27/06/2025,job board,66.3,N
+1249,Candidate 1249,candidate1249@mailbox.com,JOB-030,31/08/2025,JobBoard,76.7,N
+81,Candidate 81,candidate81@mailbox.com,JOB-003,23/02/2025,JobBoard,58.8,N
+346,Candidate 346,,JOB-009,23/12/2025,career site,56.6,N
+418,Candidate 418,candidate418@mailbox.com,JOB-012,21/10/2025,linkedin,38.8,N
+251,Candidate 251,candidate251@mailbox.com,JOB-007,01/10/2025,LinkedIn ,79.8,N
+309,Candidate 309,candidate309@mailbox.com,JOB-008,31/03/2025,job board,38.3,N
+296,Candidate 296,candidate296@mailbox.com,JOB-008,14/05/2025,LinkedIn ,40.9,N
+546,Candidate 546,candidate546@mailbox.com,JOB-016,23/01/2025,LinkedIn ,44.7,N
+955,Candidate 955,candidate955@mailbox.com,JOB-024,10/04/2025,Job-Board,53.7,N
+833,Candidate 833,candidate833@mailbox.com,JOB-021,01/06/2025,job board,56.0,N
+882,Candidate 882,candidate882@mailbox.com,JOB-022,26/01/2025,LinkedIn ,73.8,N
+327,Candidate 327,,JOB-009,20/12/2025,agency,45.1,N
+794,Candidate 794,,JOB-021,29/05/2025,Referral ,66.6,N
+121,Candidate 121,,JOB-003,19/02/2025,LinkedIn ,52.2,N
+1017,Candidate 1017,candidate1017@mailbox.com,JOB-026,19/10/2025,LinkedIn ,75.2,N
+440,Candidate 440,candidate440@mailbox.com,JOB-013,04/05/2025,LINKEDIN,50.1,N
+220,Candidate 220,candidate220@mailbox.com,JOB-006,14/09/2025,job board,66.5,N
+689,Candidate 689,candidate689@mailbox.com,JOB-019,29/09/2025,job board,71.8,N
+968,Candidate 968,candidate968@mailbox.com,JOB-024,10/03/2025,job board,58.6,Y
+193,Candidate 193,candidate193@mailbox.com,JOB-005,17/07/2025,LinkedIn ,33.9,N
+886,Candidate 886,candidate886@mailbox.com,JOB-022,12/02/2025,linkedin,50.8,N
+291,Candidate 291,,JOB-007,27/09/2025,job board,58.5,Y
+181,Candidate 181,candidate181@mailbox.com,JOB-005,02/07/2025,LINKEDIN,77.4,N
+1065,Candidate 1065,candidate1065@mailbox.com,JOB-027,25/06/2025,LinkedIn ,55.6,N
+186,Candidate 186,candidate186@mailbox.com,JOB-005,08/07/2025,agency,63.2,N
+602,Candidate 602,candidate602@mailbox.com,JOB-016,11/02/2025,LinkedIn ,66.3,N
+466,Candidate 466,candidate466@mailbox.com,JOB-013,29/05/2025,Career_Site,63.6,N
+512,Candidate 512,candidate512@mailbox.com,JOB-015,28/10/2025,LinkedIn ,71.4,Y
+205,Candidate 205,candidate205@mailbox.com,JOB-006,12/10/2025,Career_Site,52.6,N
+1171,Candidate 1171,candidate1171@mailbox.com,JOB-028,27/10/2025,job board,62.5,N
+576,Candidate 576,candidate576@mailbox.com,JOB-016,03/02/2025,Career_Site,70.2,Y
+75,Candidate 75,candidate75@mailbox.com,JOB-002,09/10/2025,LINKEDIN,62.5,N
+999,Candidate 999,candidate999@mailbox.com,JOB-026,25/10/2025,Career_Site,69.1,N
+63,Candidate 63,candidate63@mailbox.com,JOB-002,17/09/2025,Job-Board,66.2,N
+992,Candidate 992,candidate992@mailbox.com,JOB-025,28/06/2025,career site,43.0,N
+433,Candidate 433,candidate433@mailbox.com,JOB-012,26/09/2025,Career_Site,51.7,N
+3,Candidate 3,candidate3@mailbox.com,JOB-001,24/08/2025,campus drive,54.5,N
+268,Candidate 268,,JOB-007,25/10/2025,Campus-Drive,34.1,N
+85,Candidate 85,candidate85@mailbox.com,JOB-003,13/02/2025,job board,51.6,N
+463,Candidate 463,candidate463@mailbox.com,JOB-013,14/05/2025,JobBoard,67.9,N
+12,Candidate 12,candidate12@mailbox.com,JOB-001,05/09/2025,JobBoard,64.3,N
+597,Candidate 597,,JOB-016,16/02/2025,Job-Board,53.1,Y
+1034,Candidate 1034,candidate1034@mailbox.com,JOB-026,25/09/2025,job board,57.8,N
+513,Candidate 513,candidate513@mailbox.com,JOB-015,05/10/2025,LINKEDIN,69.6,N
+452,Candidate 452,candidate452@mailbox.com,JOB-013,30/05/2025,Career_Site,52.1,N
+143,Candidate 143,candidate143@mailbox.com,JOB-004,16/10/2025,linkedin,66.3,N
+960,Candidate 960,candidate960@mailbox.com,JOB-024,02/04/2025,referral,79.1,N
+962,Candidate 962,candidate962@mailbox.com,JOB-024,10/03/2025,Job-Board,70.6,N
+157,Candidate 157,candidate157@mailbox.com,JOB-004,01/11/2025,LINKEDIN,58.2,N
+210,Candidate 210,candidate210@mailbox.com,JOB-006,26/10/2025,linkedin,97.3,N
+1255,Candidate 1255,candidate1255@mailbox.com,JOB-030,27/07/2025,Career_Site,69.1,N
+793,Candidate 793,candidate793@mailbox.com,JOB-021,04/05/2025,referral,62.8,N
+1203,Candidate 1203,candidate1203@mailbox.com,JOB-029,09/11/2025,Job-Board,30.9,N
+536,Candidate 536,,JOB-015,05/10/2025,JobBoard,52.9,N
+711,Candidate 711,,JOB-019,08/10/2025,career site,25.1,N
+180,Candidate 180,,JOB-005,18/07/2025,Referral ,64.1,N
+621,Candidate 621,candidate621@mailbox.com,JOB-017,23/02/2025,campus drive,80.6,N
+778,Candidate 778,candidate778@mailbox.com,JOB-020,23/07/2025,LinkedIn ,43.1,N
+135,Candidate 135,candidate135@mailbox.com,JOB-004,11/10/2025,linkedin,54.9,N
+2,Candidate 2,candidate2@mailbox.com,JOB-001,23/08/2025,job board,45.2,N
+313,Candidate 313,candidate313@mailbox.com,JOB-008,04/04/2025,LINKEDIN,52.9,N
+441,Candidate 441,candidate441@mailbox.com,JOB-013,03/06/2025,job board,63.8,N
+110,Candidate 110,candidate110@mailbox.com,JOB-003,13/02/2025,Career_Site,68.5,N
+161,Candidate 161,candidate161@mailbox.com,JOB-005,01/07/2025,LINKEDIN,81.2,N
+472,Candidate 472,candidate472@mailbox.com,JOB-014,02/04/2025,AGENCY,67.9,N
+678,Candidate 678,candidate678@mailbox.com,JOB-018,14/06/2025,Job-Board,72.8,N
+1024,Candidate 1024,candidate1024@mailbox.com,JOB-026,24/09/2025,referral,75.9,N
+377,Candidate 377,candidate377@mailbox.com,JOB-011,30/06/2025,linkedin,82.1,Y
+206,Candidate 206,candidate206@mailbox.com,JOB-006,19/10/2025,LINKEDIN,85.6,N
+769,Candidate 769,candidate769@mailbox.com,JOB-020,04/07/2025,LINKEDIN,57.3,N
+289,Candidate 289,candidate289@mailbox.com,JOB-007,12/10/2025,job board,56.4,N
+57,Candidate 57,candidate57@mailbox.com,JOB-002,14/09/2025,LinkedIn ,56.6,N
+173,Candidate 173,candidate173@mailbox.com,JOB-005,14/06/2025,JobBoard,54.7,N
+385,Candidate 385,candidate385@mailbox.com,JOB-011,30/06/2025,LinkedIn ,59.9,N
+629,Candidate 629,candidate629@mailbox.com,JOB-017,20/03/2025,Referral ,62.8,N
+574,Candidate 574,candidate574@mailbox.com,JOB-016,18/02/2025,Career_Site,68.1,N
+232,Candidate 232,candidate232@mailbox.com,JOB-006,27/10/2025,referral,91.5,N
+1107,Candidate 1107,candidate1107@mailbox.com,JOB-027,29/07/2025,LINKEDIN,59.6,N
+774,Candidate 774,,JOB-020,24/06/2025,AGENCY,72.6,N
+1237,Candidate 1237,,JOB-030,11/08/2025,job board,55.2,N
+1026,Candidate 1026,candidate1026@mailbox.com,JOB-026,29/10/2025,Campus-Drive,56.9,N
+870,Candidate 870,candidate870@mailbox.com,JOB-022,26/01/2025,AGENCY,41.4,N
+679,Candidate 679,candidate679@mailbox.com,JOB-018,08/06/2025,Career_Site,55.5,N
+311,Candidate 311,candidate311@mailbox.com,JOB-008,14/05/2025,Job-Board,56.5,N
+78,Candidate 78,candidate78@mailbox.com,JOB-003,19/01/2025,Job-Board,61.3,N
+238,Candidate 238,candidate238@mailbox.com,JOB-006,18/09/2025,job board,79.6,N
+369,Candidate 369,candidate369@mailbox.com,JOB-010,12/07/2025,Career_Site,61.8,N
+237,Candidate 237,candidate237@mailbox.com,JOB-006,12/10/2025,JobBoard,45.2,N
+427,Candidate 427,candidate427@mailbox.com,JOB-012,14/09/2025,linkedin,38.3,N
+1219,Candidate 1219,candidate1219@mailbox.com,JOB-029,06/11/2025,LinkedIn ,65.6,N
+1115,Candidate 1115,candidate1115@mailbox.com,JOB-028,22/11/2025,LINKEDIN,47.2,N
+879,Candidate 879,candidate879@mailbox.com,JOB-022,10/02/2025,LINKEDIN,90.4,N
+982,Candidate 982,candidate982@mailbox.com,JOB-025,24/06/2025,LinkedIn ,58.8,N
+749,Candidate 749,candidate749@mailbox.com,JOB-019,04/11/2025,LINKEDIN,57.9,N
+176,Candidate 176,candidate176@mailbox.com,JOB-005,22/07/2025,JobBoard,53.1,N
+202,Candidate 202,candidate202@mailbox.com,JOB-006,27/09/2025,career site,53.3,N
+1256,Candidate 1256,candidate1256@mailbox.com,JOB-030,12/08/2025,referral,77.6,N
+655,Candidate 655,candidate655@mailbox.com,JOB-017,31/03/2025,JobBoard,76.2,N
+1243,Candidate 1243,candidate1243@mailbox.com,JOB-030,20/08/2025,job board,56.7,N
+457,Candidate 457,candidate457@mailbox.com,JOB-013,23/05/2025,AGENCY,49.7,N
+601,Candidate 601,candidate601@mailbox.com,JOB-016,06/02/2025,Referral ,68.5,N
+1089,Candidate 1089,candidate1089@mailbox.com,JOB-027,22/07/2025,job board,45.6,N
+552,Candidate 552,candidate552@mailbox.com,JOB-016,19/01/2025,Campus-Drive,74.4,N
+1211,Candidate 1211,candidate1211@mailbox.com,JOB-029,02/12/2025,Career_Site,79.5,Y
+318,Candidate 318,,JOB-008,18/04/2025,Career_Site,72.2,N
+1254,Candidate 1254,candidate1254@mailbox.com,JOB-030,05/08/2025,career site,55.6,N
+1180,Candidate 1180,candidate1180@mailbox.com,JOB-028,29/10/2025,AGENCY,82.5,N
+709,Candidate 709,candidate709@mailbox.com,JOB-019,22/10/2025,Referral ,87.1,Y
+153,Candidate 153,candidate153@mailbox.com,JOB-004,06/11/2025,Career_Site,68.7,N
+666,Candidate 666,candidate666@mailbox.com,JOB-018,04/06/2025,Job-Board,66.8,Y
+1135,Candidate 1135,candidate1135@mailbox.com,JOB-028,18/11/2025,campus drive,55.8,N
+619,Candidate 619,candidate619@mailbox.com,JOB-017,02/03/2025,Job-Board,65.2,N
+1174,Candidate 1174,,JOB-028,07/11/2025,career site,73.2,N
+1056,Candidate 1056,candidate1056@mailbox.com,JOB-027,18/07/2025,LINKEDIN,51.4,N
+1133,Candidate 1133,candidate1133@mailbox.com,JOB-028,30/10/2025,Campus-Drive,69.0,N
+527,Candidate 527,candidate527@mailbox.com,JOB-015,26/10/2025,AGENCY,64.5,N
+1121,Candidate 1121,candidate1121@mailbox.com,JOB-028,26/10/2025,referral,70.8,N
+1176,Candidate 1176,candidate1176@mailbox.com,JOB-028,10/11/2025,LINKEDIN,79.0,N
+265,Candidate 265,candidate265@mailbox.com,JOB-007,08/10/2025,career site,44.6,N
+292,Candidate 292,,JOB-008,23/04/2025,referral,89.9,N
+1244,Candidate 1244,,JOB-030,10/08/2025,agency,51.0,N
+1022,Candidate 1022,candidate1022@mailbox.com,JOB-026,28/09/2025,linkedin,88.8,N
+685,Candidate 685,,JOB-018,17/06/2025,JobBoard,51.7,N
+23,Candidate 23,,JOB-002,17/10/2025,JobBoard,56.7,Y
+593,Candidate 593,,JOB-016,26/01/2025,LinkedIn ,65.6,N
+1168,Candidate 1168,candidate1168@mailbox.com,JOB-028,13/10/2025,JobBoard,74.8,N
+544,Candidate 544,candidate544@mailbox.com,JOB-015,04/10/2025,linkedin,58.4,N
+259,Candidate 259,candidate259@mailbox.com,JOB-007,24/09/2025,referral,99.0,Y
+228,Candidate 228,candidate228@mailbox.com,JOB-006,20/10/2025,linkedin,59.8,N
+317,Candidate 317,candidate317@mailbox.com,JOB-008,08/05/2025,campus drive,56.7,N
+1063,Candidate 1063,candidate1063@mailbox.com,JOB-027,21/06/2025,Job-Board,55.5,N
+108,Candidate 108,,JOB-003,04/02/2025,Job-Board,65.8,N
+1147,Candidate 1147,candidate1147@mailbox.com,JOB-028,10/11/2025,JobBoard,64.2,N
+892,Candidate 892,,JOB-023,12/12/2025,linkedin,77.4,N
+428,Candidate 428,candidate428@mailbox.com,JOB-012,20/10/2025,LinkedIn ,67.1,N
+86,Candidate 86,candidate86@mailbox.com,JOB-003,13/02/2025,JobBoard,51.9,N
+795,Candidate 795,,JOB-021,04/06/2025,LinkedIn ,69.9,N
+1240,Candidate 1240,candidate1240@mailbox.com,JOB-030,31/08/2025,LinkedIn ,88.4,N
+525,Candidate 525,candidate525@mailbox.com,JOB-015,02/10/2025,AGENCY,63.3,N
+31,Candidate 31,candidate31@mailbox.com,JOB-002,04/10/2025,JobBoard,55.6,N
+11,Candidate 11,candidate11@mailbox.com,JOB-001,08/08/2025,Referral ,76.9,N
+439,Candidate 439,candidate439@mailbox.com,JOB-013,15/05/2025,Job-Board,46.9,N
+343,Candidate 343,candidate343@mailbox.com,JOB-009,25/11/2025,career site,43.4,N
+733,Candidate 733,candidate733@mailbox.com,JOB-019,18/10/2025,campus drive,56.3,N
+459,Candidate 459,candidate459@mailbox.com,JOB-013,15/05/2025,agency,80.7,Y
+912,Candidate 912,candidate912@mailbox.com,JOB-023,15/11/2025,linkedin,44.8,N
+126,Candidate 126,candidate126@mailbox.com,JOB-003,01/03/2025,AGENCY,58.9,N
+258,Candidate 258,candidate258@mailbox.com,JOB-007,29/10/2025,referral,92.0,N
+1091,Candidate 1091,,JOB-027,09/07/2025,LinkedIn ,58.5,N
+568,Candidate 568,candidate568@mailbox.com,JOB-016,31/01/2025,LinkedIn ,73.1,N
+314,Candidate 314,candidate314@mailbox.com,JOB-008,16/04/2025,JobBoard,63.9,N
+598,Candidate 598,,JOB-016,04/02/2025,Job-Board,62.1,N
+753,Candidate 753,candidate753@mailbox.com,JOB-020,26/06/2025,AGENCY,81.1,Y
+5,Candidate 5,candidate5@mailbox.com,JOB-001,16/08/2025,JobBoard,71.1,N
+757,Candidate 757,candidate757@mailbox.com,JOB-020,25/06/2025,job board,64.6,N
+199,Candidate 199,candidate199@mailbox.com,JOB-006,15/10/2025,JobBoard,74.3,N
+410,Candidate 410,candidate410@mailbox.com,JOB-012,23/10/2025,Career_Site,79.3,N

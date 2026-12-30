@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Recruitment Intelligence & Hiring Analytics</title>
+<style>
+  :root{ --accent:#2E5EAA; --text:#1e293b; --muted:#64748b; }
+  *{box-sizing:border-box;}
+  body{font-family:Arial,Helvetica,sans-serif; margin:0;
+    background:linear-gradient(180deg,#0f172a 0%, #1e293b 220px, #f1f5f9 220px); color:var(--text);}
+  header{padding:32px 40px 16px; color:#fff;}
+  header h1{margin:0 0 6px; font-size:26px;}
+  header p{margin:0; color:#cbd5e1; font-size:14px;}
+  .badge{display:inline-block; background:#fde68a; color:#78350f; font-size:11px; font-weight:700;
+    padding:3px 8px; border-radius:4px; margin-top:8px;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 24px 60px;}
+  .kpis{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:16px; margin-top:-30px;}
+  .kpi{background:#fff; border-radius:12px; padding:18px 20px; box-shadow:0 4px 16px rgba(0,0,0,.08);}
+  .kpi .label{font-size:12px; color:var(--muted); text-transform:uppercase;}
+  .kpi .value{font-size:26px; font-weight:700; color:var(--accent); margin-top:4px;}
+  .section{margin-top:34px;}
+  .section h2{font-size:18px; border-left:4px solid var(--accent); padding-left:10px;}
+  .card{background:#fff; border-radius:12px; padding:16px; box-shadow:0 4px 16px rgba(0,0,0,.06); margin-bottom:10px;}
+  .card img{width:100%; border-radius:6px;}
+  .insight{background:#eef2ff; border-left:4px solid var(--accent); padding:12px 16px; border-radius:6px; font-size:14px; margin-top:10px;}
+  .flag{background:#fef2f2; border-left:4px solid #d9534f;}
+  .pipeline{display:flex; gap:10px; flex-wrap:wrap; font-size:13px; color:var(--muted); margin-top:6px;}
+  .pipeline span{background:#f1f5f9; padding:4px 10px; border-radius:20px;}
+  footer{text-align:center; color:var(--muted); font-size:12px; padding:30px 0;}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Recruitment Intelligence &amp; Hiring Analytics</h1>
+    <p>A cleaned, multi-source, normalized recruitment analytics database</p>
+  </div>
+</header>
+<div class="wrap">
+  <div class="kpis">
+    <div class="kpi"><div class="label">Applications</div><div class="value">1,073</div><div style="font-size:12px;color:var(--muted)">after removing 396 duplicate records across 3 raw sources</div></div>
+    <div class="kpi"><div class="label">Hires</div><div class="value">113</div><div style="font-size:12px;color:var(--muted)">63.8% offer acceptance</div></div>
+    <div class="kpi"><div class="label">Avg Time-to-Hire</div><div class="value">44.9 days</div><div style="font-size:12px;color:var(--muted)">up to 65 in Oct/Nov</div></div>
+    <div class="kpi"><div class="label">Sources Tracked</div><div class="value">6</div><div style="font-size:12px;color:var(--muted)">standardized from inconsistent raw spellings</div></div>
+  </div>
+
+  <div class="section">
+    <h2>1. Where the data came from</h2>
+    <div class="card">
+      <div class="pipeline">
+        <span>ats_export.csv (904 rows)</span>→<span>jobboard_leads.csv (565 rows, different columns, DD/MM/YYYY dates)</span>→<span>internal_tracking.csv (425 rows, recruiter notes)</span>→<span>396 duplicates removed</span>→<span>1,073 clean applications</span>
+      </div>
+      <div class="insight">The same person sometimes applies through the job board and also shows up in the ATS under a separate entry. Before building the database, I matched these by name and email and removed the duplicates.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2. Hiring Funnel</h2>
+    <div class="card"><img src="charts/funnel.png" alt="funnel"></div>
+  </div>
+
+  <div class="section">
+    <h2>3. Source of Hire</h2>
+    <div class="card">
+      <img src="charts/source_performance.png" alt="source performance">
+      <div class="insight">Referral and Campus Drive convert best despite lower volume; Agency converts worst despite steady volume — see the Weekly Hiring Report for the recommendation.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4. Time-to-Hire — Anomaly Flagged</h2>
+    <div class="card">
+      <img src="charts/time_to_hire_trend.png" alt="time to hire trend">
+      <div class="insight flag"><b>Anomaly:</b> average time-to-hire jumped to 60–65 days in Oct/Nov, roughly double the typical range — flagged in the weekly hiring report for follow-up.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>5. Time-to-Hire by Department</h2>
+    <div class="card"><img src="charts/dept_time_to_hire.png" alt="department time to hire"></div>
+  </div>
+
+  <div class="section">
+    <h2>6. Reports for different audiences</h2>
+    <div class="card">
+      <p style="margin:4px 0"><a href="https://github.com/PrasannaTech111/recruitment-hiring-analytics/blob/main/docs/WEEKLY_HIRING_REPORT.md" target="_blank">Weekly Hiring Report</a> — the week's hiring numbers, what changed, and what to look into next.</p>
+      <p style="margin:4px 0"><a href="https://github.com/PrasannaTech111/recruitment-hiring-analytics/blob/main/docs/CUSTOMER_SUPPORT_EXAMPLE.md" target="_blank">Customer Support Example</a> — a sample reply explaining a hiring metric to a customer, in plain language.</p>
+      <p style="margin:4px 0"><a href="https://github.com/PrasannaTech111/recruitment-hiring-analytics/blob/main/docs/DATA_DICTIONARY.md" target="_blank">Data Dictionary</a> — what each table and column in the database actually means.</p>
+      <p style="margin:4px 0"><a href="https://github.com/PrasannaTech111/recruitment-hiring-analytics/blob/main/sql/queries.sql" target="_blank">SQL Queries</a> — the queries behind every number on this page.</p>
+      <p style="margin:4px 0"><a href="https://github.com/PrasannaTech111/recruitment-hiring-analytics/blob/main/excel/Recruitment_Analytics.xlsx" target="_blank">Excel Workbook</a> — the same data in Excel, with working VLOOKUP and summary formulas.</p>
+    </div>
+  </div>
+
+  <footer>Python (pandas, matplotlib) · SQL (SQLite) · Excel (openpyxl) · HTML/CSS. Full source in this repository. Dataset is synthetic, built to resemble realistic recruitment patterns.</footer>
+</div>
+</body>
+</html>

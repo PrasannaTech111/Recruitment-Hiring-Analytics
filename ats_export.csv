@@ -1,0 +1,905 @@
+app_id,candidate_name,candidate_email,job_code,applied_date,source,ai_score,screened,interviewed,offered,hired
+410,Candidate 410,candidate410@mailbox.com,JOB-012,2025-10-23,Career Site,79.3,True,False,False,False
+736,Candidate 736,candidate736@mailbox.com,JOB-019,2025-11-04,Career Site,51.1,False,False,False,False
+371,Candidate 371,candidate371@mailbox.com,JOB-010,2025-06-21,LinkedIn,64.2,True,True,False,False
+588,Candidate 588,candidate588@mailbox.com,JOB-016,2025-02-05,LinkedIn,66.2,False,False,False,False
+237,Candidate 237,candidate237@mailbox.com,JOB-006,2025-10-12,Job Board,45.2,True,False,False,False
+120,Candidate 120,candidate120@mailbox.com,JOB-003,2025-02-04,Career Site,49.5,True,True,False,False
+263,Candidate 263,candidate263@mailbox.com,JOB-007,2025-10-18,LinkedIn,93.1,True,False,False,False
+108,Candidate 108,candidate108@mailbox.com,JOB-003,2025-02-04,Job Board,65.8,False,False,False,False
+268,Candidate 268,candidate268@mailbox.com,JOB-007,2025-10-25,Campus Drive,34.1,False,False,False,False
+269,Candidate 269,candidate269@mailbox.com,JOB-007,2025-09-27,Career Site,32.3,False,False,False,False
+497,Candidate 497,candidate497@mailbox.com,JOB-014,2025-03-30,Campus Drive,55.7,True,False,False,False
+109,Candidate 109,candidate109@mailbox.com,JOB-003,2025-02-04,Referral,68.6,False,False,False,False
+1088,Candidate 1088,candidate1088@mailbox.com,JOB-027,2025-07-19,LinkedIn,81.1,False,False,False,False
+960,Candidate 960,candidate960@mailbox.com,JOB-024,2025-04-02,Referral,79.1,True,False,False,False
+986,Candidate 986,candidate986@mailbox.com,JOB-025,2025-06-06,Career Site,43.0,True,True,True,True
+444,Candidate 444,candidate444@mailbox.com,JOB-013,2025-05-13,LinkedIn,76.0,True,False,False,False
+664,Candidate 664,candidate664@mailbox.com,JOB-018,2025-06-24,Job Board,84.9,True,True,False,False
+316,Candidate 316,candidate316@mailbox.com,JOB-008,2025-04-13,LinkedIn,80.9,True,False,False,False
+764,Candidate 764,candidate764@mailbox.com,JOB-020,2025-07-27,LinkedIn,65.2,True,True,True,True
+964,Candidate 964,candidate964@mailbox.com,JOB-024,2025-03-06,LinkedIn,55.0,True,True,False,False
+1114,Candidate 1114,candidate1114@mailbox.com,JOB-027,2025-07-23,Referral,99.0,True,False,False,False
+1091,Candidate 1091,candidate1091@mailbox.com,JOB-027,2025-07-09,LinkedIn,58.5,True,False,False,False
+775,Candidate 775,candidate775@mailbox.com,JOB-020,2025-06-29,LinkedIn,51.1,True,True,True,True
+1199,Candidate 1199,candidate1199@mailbox.com,JOB-029,2025-11-10,LinkedIn,64.5,True,False,False,False
+504,Candidate 504,candidate504@mailbox.com,JOB-015,2025-10-31,LinkedIn,43.0,False,False,False,False
+967,Candidate 967,candidate967@mailbox.com,JOB-024,2025-03-24,LinkedIn,60.9,True,True,True,True
+350,Candidate 350,candidate350@mailbox.com,JOB-009,2025-12-26,LinkedIn,56.2,False,False,False,False
+481,Candidate 481,candidate481@mailbox.com,JOB-014,2025-04-21,Job Board,53.8,True,False,False,False
+326,Candidate 326,candidate326@mailbox.com,JOB-009,2025-11-18,LinkedIn,59.2,True,True,True,True
+996,Candidate 996,candidate996@mailbox.com,JOB-025,2025-07-10,LinkedIn,54.0,False,False,False,False
+924,Candidate 924,candidate924@mailbox.com,JOB-024,2025-03-15,Agency,45.8,False,False,False,False
+594,Candidate 594,candidate594@mailbox.com,JOB-016,2025-02-08,LinkedIn,45.8,False,False,False,False
+887,Candidate 887,candidate887@mailbox.com,JOB-022,2025-01-11,Job Board,54.9,False,False,False,False
+66,Candidate 66,candidate66@mailbox.com,JOB-002,2025-10-18,LinkedIn,77.0,True,True,True,False
+143,Candidate 143,candidate143@mailbox.com,JOB-004,2025-10-16,LinkedIn,66.3,True,False,False,False
+834,Candidate 834,candidate834@mailbox.com,JOB-021,2025-05-07,LinkedIn,79.8,True,True,False,False
+901,Candidate 901,candidate901@mailbox.com,JOB-023,2025-12-06,LinkedIn,70.6,False,False,False,False
+639,Candidate 639,candidate639@mailbox.com,JOB-017,2025-02-25,Career Site,81.7,True,False,False,False
+878,Candidate 878,candidate878@mailbox.com,JOB-022,2025-02-03,LinkedIn,52.8,True,True,True,True
+836,Candidate 836,candidate836@mailbox.com,JOB-021,2025-05-05,LinkedIn,57.1,False,False,False,False
+654,Candidate 654,candidate654@mailbox.com,JOB-017,2025-02-16,Agency,63.7,True,True,False,False
+756,Candidate 756,candidate756@mailbox.com,JOB-020,2025-06-17,Agency,66.8,True,True,True,True
+187,Candidate 187,candidate187@mailbox.com,JOB-005,2025-07-07,LinkedIn,64.6,False,False,False,False
+958,Candidate 958,candidate958@mailbox.com,JOB-024,2025-04-05,Job Board,73.8,False,False,False,False
+1080,Candidate 1080,candidate1080@mailbox.com,JOB-027,2025-07-24,Campus Drive,72.1,True,True,True,True
+1234,Candidate 1234,candidate1234@mailbox.com,JOB-030,2025-07-30,Career Site,85.0,False,False,False,False
+843,Candidate 843,candidate843@mailbox.com,JOB-021,2025-05-12,LinkedIn,50.7,False,False,False,False
+738,Candidate 738,candidate738@mailbox.com,JOB-019,2025-10-08,LinkedIn,62.7,False,False,False,False
+1077,Candidate 1077,candidate1077@mailbox.com,JOB-027,2025-07-24,Campus Drive,56.8,False,False,False,False
+304,Candidate 304,candidate304@mailbox.com,JOB-008,2025-05-04,Job Board,53.7,True,True,True,True
+614,Candidate 614,candidate614@mailbox.com,JOB-017,2025-03-19,LinkedIn,78.9,True,True,True,True
+202,Candidate 202,candidate202@mailbox.com,JOB-006,2025-09-27,Career Site,53.3,False,False,False,False
+914,Candidate 914,candidate914@mailbox.com,JOB-023,2025-12-14,Referral,69.0,True,False,False,False
+977,Candidate 977,candidate977@mailbox.com,JOB-025,2025-06-25,LinkedIn,51.6,True,True,True,True
+926,Candidate 926,candidate926@mailbox.com,JOB-024,2025-03-20,Job Board,91.2,True,True,False,False
+472,Candidate 472,candidate472@mailbox.com,JOB-014,2025-04-02,Agency,67.9,True,True,False,False
+132,Candidate 132,candidate132@mailbox.com,JOB-004,2025-11-12,LinkedIn,75.0,False,False,False,False
+134,Candidate 134,candidate134@mailbox.com,JOB-004,2025-11-01,LinkedIn,88.9,False,False,False,False
+82,Candidate 82,candidate82@mailbox.com,JOB-003,2025-02-04,Career Site,62.3,True,False,False,False
+1029,Candidate 1029,candidate1029@mailbox.com,JOB-026,2025-10-18,LinkedIn,58.7,False,False,False,False
+806,Candidate 806,candidate806@mailbox.com,JOB-021,2025-05-19,Job Board,78.9,True,False,False,False
+773,Candidate 773,candidate773@mailbox.com,JOB-020,2025-07-20,Job Board,69.5,False,False,False,False
+61,Candidate 61,candidate61@mailbox.com,JOB-002,2025-10-05,Agency,55.2,True,True,True,False
+322,Candidate 322,candidate322@mailbox.com,JOB-009,2025-11-19,Career Site,45.2,False,False,False,False
+1044,Candidate 1044,candidate1044@mailbox.com,JOB-026,2025-11-02,Job Board,87.6,True,True,True,False
+76,Candidate 76,candidate76@mailbox.com,JOB-002,2025-09-27,Job Board,38.6,False,False,False,False
+939,Candidate 939,candidate939@mailbox.com,JOB-024,2025-03-29,Campus Drive,50.2,False,False,False,False
+839,Candidate 839,candidate839@mailbox.com,JOB-021,2025-05-10,Job Board,41.5,True,True,False,False
+651,Candidate 651,candidate651@mailbox.com,JOB-017,2025-02-28,Agency,88.7,False,False,False,False
+482,Candidate 482,candidate482@mailbox.com,JOB-014,2025-04-18,Job Board,71.9,False,False,False,False
+767,Candidate 767,candidate767@mailbox.com,JOB-020,2025-07-21,Job Board,34.0,False,False,False,False
+695,Candidate 695,candidate695@mailbox.com,JOB-019,2025-10-28,Campus Drive,59.4,True,False,False,False
+895,Candidate 895,candidate895@mailbox.com,JOB-023,2025-11-29,LinkedIn,74.8,True,True,False,False
+650,Candidate 650,candidate650@mailbox.com,JOB-017,2025-03-11,Campus Drive,62.5,False,False,False,False
+89,Candidate 89,candidate89@mailbox.com,JOB-003,2025-02-09,Career Site,41.2,False,False,False,False
+1071,Candidate 1071,candidate1071@mailbox.com,JOB-027,2025-06-29,LinkedIn,81.2,False,False,False,False
+632,Candidate 632,candidate632@mailbox.com,JOB-017,2025-03-05,Career Site,58.5,True,True,False,False
+50,Candidate 50,candidate50@mailbox.com,JOB-002,2025-09-09,Agency,59.5,False,False,False,False
+191,Candidate 191,candidate191@mailbox.com,JOB-005,2025-07-21,Agency,71.4,True,False,False,False
+302,Candidate 302,candidate302@mailbox.com,JOB-008,2025-03-31,LinkedIn,69.7,False,False,False,False
+629,Candidate 629,candidate629@mailbox.com,JOB-017,2025-03-20,Referral,62.8,True,False,False,False
+160,Candidate 160,candidate160@mailbox.com,JOB-005,2025-06-24,Referral,70.9,True,True,True,True
+1180,Candidate 1180,candidate1180@mailbox.com,JOB-028,2025-10-29,Agency,82.5,True,True,True,False
+315,Candidate 315,candidate315@mailbox.com,JOB-008,2025-04-25,Job Board,49.2,True,True,False,False
+1201,Candidate 1201,candidate1201@mailbox.com,JOB-029,2025-12-03,LinkedIn,51.3,True,False,False,False
+249,Candidate 249,candidate249@mailbox.com,JOB-007,2025-10-06,LinkedIn,75.1,True,True,False,False
+569,Candidate 569,candidate569@mailbox.com,JOB-016,2025-02-15,Job Board,65.5,True,True,False,False
+1130,Candidate 1130,candidate1130@mailbox.com,JOB-028,2025-10-15,LinkedIn,56.9,False,False,False,False
+1210,Candidate 1210,candidate1210@mailbox.com,JOB-029,2025-12-06,Career Site,86.2,False,False,False,False
+391,Candidate 391,candidate391@mailbox.com,JOB-011,2025-06-13,Career Site,81.5,False,False,False,False
+342,Candidate 342,candidate342@mailbox.com,JOB-009,2025-12-05,Campus Drive,49.1,True,False,False,False
+485,Candidate 485,candidate485@mailbox.com,JOB-014,2025-04-17,Agency,59.5,True,True,False,False
+281,Candidate 281,candidate281@mailbox.com,JOB-007,2025-10-08,LinkedIn,43.8,True,True,True,False
+980,Candidate 980,candidate980@mailbox.com,JOB-025,2025-06-26,LinkedIn,57.7,True,False,False,False
+549,Candidate 549,candidate549@mailbox.com,JOB-016,2025-02-16,LinkedIn,54.8,True,False,False,False
+464,Candidate 464,candidate464@mailbox.com,JOB-013,2025-05-25,Career Site,46.5,False,False,False,False
+195,Candidate 195,candidate195@mailbox.com,JOB-006,2025-10-09,Referral,94.3,False,False,False,False
+480,Candidate 480,candidate480@mailbox.com,JOB-014,2025-04-07,Career Site,68.4,True,False,False,False
+182,Candidate 182,candidate182@mailbox.com,JOB-005,2025-07-05,LinkedIn,60.5,False,False,False,False
+13,Candidate 13,candidate13@mailbox.com,JOB-001,2025-08-22,Job Board,64.9,True,True,False,False
+577,Candidate 577,candidate577@mailbox.com,JOB-016,2025-02-15,Career Site,67.9,False,False,False,False
+1052,Candidate 1052,candidate1052@mailbox.com,JOB-027,2025-07-23,LinkedIn,45.6,False,False,False,False
+349,Candidate 349,candidate349@mailbox.com,JOB-009,2025-12-10,Job Board,45.5,False,False,False,False
+311,Candidate 311,candidate311@mailbox.com,JOB-008,2025-05-14,Job Board,56.5,True,False,False,False
+458,Candidate 458,candidate458@mailbox.com,JOB-013,2025-04-30,Career Site,66.0,True,True,False,False
+686,Candidate 686,candidate686@mailbox.com,JOB-018,2025-06-17,Job Board,89.3,True,True,False,False
+312,Candidate 312,candidate312@mailbox.com,JOB-008,2025-04-24,LinkedIn,53.1,False,False,False,False
+737,Candidate 737,candidate737@mailbox.com,JOB-019,2025-09-23,Agency,48.2,True,True,False,False
+1202,Candidate 1202,candidate1202@mailbox.com,JOB-029,2025-11-25,Referral,87.0,False,False,False,False
+827,Candidate 827,candidate827@mailbox.com,JOB-021,2025-05-06,LinkedIn,39.7,False,False,False,False
+429,Candidate 429,candidate429@mailbox.com,JOB-012,2025-09-26,Agency,71.7,False,False,False,False
+205,Candidate 205,candidate205@mailbox.com,JOB-006,2025-10-12,Career Site,52.6,False,False,False,False
+240,Candidate 240,candidate240@mailbox.com,JOB-006,2025-10-25,Career Site,79.6,True,False,False,False
+665,Candidate 665,candidate665@mailbox.com,JOB-018,2025-07-06,LinkedIn,74.3,True,True,False,False
+324,Candidate 324,candidate324@mailbox.com,JOB-009,2025-12-20,LinkedIn,81.5,True,True,True,False
+196,Candidate 196,candidate196@mailbox.com,JOB-006,2025-10-19,Job Board,66.2,True,False,False,False
+662,Candidate 662,candidate662@mailbox.com,JOB-018,2025-07-03,LinkedIn,78.1,False,False,False,False
+539,Candidate 539,candidate539@mailbox.com,JOB-015,2025-10-10,LinkedIn,81.3,True,True,False,False
+1070,Candidate 1070,candidate1070@mailbox.com,JOB-027,2025-06-21,Job Board,41.0,True,False,False,False
+136,Candidate 136,candidate136@mailbox.com,JOB-004,2025-11-16,LinkedIn,74.6,True,True,False,False
+732,Candidate 732,candidate732@mailbox.com,JOB-019,2025-10-19,Referral,52.6,True,True,False,False
+164,Candidate 164,candidate164@mailbox.com,JOB-005,2025-07-07,LinkedIn,69.4,False,False,False,False
+1064,Candidate 1064,candidate1064@mailbox.com,JOB-027,2025-07-05,LinkedIn,92.8,False,False,False,False
+271,Candidate 271,candidate271@mailbox.com,JOB-007,2025-10-12,Referral,80.8,True,True,True,True
+420,Candidate 420,candidate420@mailbox.com,JOB-012,2025-09-24,Job Board,46.2,False,False,False,False
+538,Candidate 538,candidate538@mailbox.com,JOB-015,2025-10-29,Career Site,48.7,False,False,False,False
+59,Candidate 59,candidate59@mailbox.com,JOB-002,2025-09-17,LinkedIn,69.5,True,True,False,False
+1041,Candidate 1041,candidate1041@mailbox.com,JOB-026,2025-10-22,Career Site,90.4,True,True,False,False
+1025,Candidate 1025,candidate1025@mailbox.com,JOB-026,2025-10-10,Job Board,55.5,False,False,False,False
+909,Candidate 909,candidate909@mailbox.com,JOB-023,2025-12-18,LinkedIn,48.6,False,False,False,False
+661,Candidate 661,candidate661@mailbox.com,JOB-018,2025-06-15,LinkedIn,52.1,True,False,False,False
+905,Candidate 905,candidate905@mailbox.com,JOB-023,2025-11-15,Campus Drive,72.4,True,False,False,False
+1008,Candidate 1008,candidate1008@mailbox.com,JOB-026,2025-09-26,Agency,75.4,True,False,False,False
+1031,Candidate 1031,candidate1031@mailbox.com,JOB-026,2025-09-29,Campus Drive,70.9,False,False,False,False
+423,Candidate 423,candidate423@mailbox.com,JOB-012,2025-09-24,LinkedIn,65.9,False,False,False,False
+28,Candidate 28,candidate28@mailbox.com,JOB-002,2025-10-12,Agency,51.8,False,False,False,False
+203,Candidate 203,candidate203@mailbox.com,JOB-006,2025-10-25,LinkedIn,49.4,False,False,False,False
+970,Candidate 970,candidate970@mailbox.com,JOB-024,2025-04-10,Job Board,59.4,True,False,False,False
+232,Candidate 232,candidate232@mailbox.com,JOB-006,2025-10-27,Referral,91.5,True,True,False,False
+127,Candidate 127,candidate127@mailbox.com,JOB-003,2025-02-04,LinkedIn,71.3,True,True,False,False
+1148,Candidate 1148,candidate1148@mailbox.com,JOB-028,2025-11-03,LinkedIn,65.4,False,False,False,False
+554,Candidate 554,candidate554@mailbox.com,JOB-016,2025-02-15,Referral,67.4,True,True,True,False
+1240,Candidate 1240,candidate1240@mailbox.com,JOB-030,2025-08-31,LinkedIn,88.4,True,False,False,False
+170,Candidate 170,candidate170@mailbox.com,JOB-005,2025-07-22,LinkedIn,93.3,True,True,True,True
+613,Candidate 613,candidate613@mailbox.com,JOB-017,2025-03-24,LinkedIn,75.7,True,True,False,False
+743,Candidate 743,candidate743@mailbox.com,JOB-019,2025-10-16,Job Board,65.0,True,True,False,False
+1152,Candidate 1152,candidate1152@mailbox.com,JOB-028,2025-10-22,Referral,65.1,True,True,False,False
+725,Candidate 725,candidate725@mailbox.com,JOB-019,2025-10-23,Job Board,61.1,True,True,True,True
+532,Candidate 532,candidate532@mailbox.com,JOB-015,2025-11-07,LinkedIn,60.2,False,False,False,False
+91,Candidate 91,candidate91@mailbox.com,JOB-003,2025-02-24,Job Board,57.0,True,True,False,False
+402,Candidate 402,candidate402@mailbox.com,JOB-011,2025-07-22,LinkedIn,93.0,True,False,False,False
+938,Candidate 938,candidate938@mailbox.com,JOB-024,2025-04-05,LinkedIn,82.9,True,False,False,False
+168,Candidate 168,candidate168@mailbox.com,JOB-005,2025-06-12,LinkedIn,77.3,False,False,False,False
+768,Candidate 768,candidate768@mailbox.com,JOB-020,2025-07-01,Job Board,55.6,True,False,False,False
+364,Candidate 364,candidate364@mailbox.com,JOB-010,2025-07-23,LinkedIn,84.7,True,True,False,False
+1081,Candidate 1081,candidate1081@mailbox.com,JOB-027,2025-07-07,Job Board,37.8,True,True,False,False
+81,Candidate 81,candidate81@mailbox.com,JOB-003,2025-02-23,Job Board,58.8,True,False,False,False
+299,Candidate 299,candidate299@mailbox.com,JOB-008,2025-05-13,Campus Drive,76.6,False,False,False,False
+336,Candidate 336,candidate336@mailbox.com,JOB-009,2025-11-28,LinkedIn,89.2,True,True,False,False
+79,Candidate 79,candidate79@mailbox.com,JOB-003,2025-01-27,LinkedIn,64.3,True,True,False,False
+746,Candidate 746,candidate746@mailbox.com,JOB-019,2025-10-02,Job Board,91.4,True,True,True,True
+36,Candidate 36,candidate36@mailbox.com,JOB-002,2025-10-03,LinkedIn,72.1,False,False,False,False
+256,Candidate 256,candidate256@mailbox.com,JOB-007,2025-10-04,Job Board,53.6,False,False,False,False
+1016,Candidate 1016,candidate1016@mailbox.com,JOB-026,2025-09-25,Job Board,57.3,True,True,False,False
+951,Candidate 951,candidate951@mailbox.com,JOB-024,2025-04-08,LinkedIn,65.3,True,True,False,False
+624,Candidate 624,candidate624@mailbox.com,JOB-017,2025-03-24,Job Board,66.6,True,True,False,False
+419,Candidate 419,candidate419@mailbox.com,JOB-012,2025-10-02,Campus Drive,67.8,False,False,False,False
+7,Candidate 7,candidate7@mailbox.com,JOB-001,2025-09-16,Job Board,58.5,True,False,False,False
+710,Candidate 710,candidate710@mailbox.com,JOB-019,2025-09-26,LinkedIn,55.6,True,True,True,True
+574,Candidate 574,candidate574@mailbox.com,JOB-016,2025-02-18,Career Site,68.1,False,False,False,False
+48,Candidate 48,candidate48@mailbox.com,JOB-002,2025-10-01,Agency,79.4,False,False,False,False
+1094,Candidate 1094,candidate1094@mailbox.com,JOB-027,2025-07-31,Job Board,62.9,False,False,False,False
+1213,Candidate 1213,candidate1213@mailbox.com,JOB-029,2025-11-16,LinkedIn,75.3,False,False,False,False
+1101,Candidate 1101,candidate1101@mailbox.com,JOB-027,2025-06-20,LinkedIn,54.3,True,True,False,False
+387,Candidate 387,candidate387@mailbox.com,JOB-011,2025-06-27,Agency,57.0,False,False,False,False
+479,Candidate 479,candidate479@mailbox.com,JOB-014,2025-03-21,Career Site,48.4,True,False,False,False
+95,Candidate 95,candidate95@mailbox.com,JOB-003,2025-01-29,Job Board,61.1,False,False,False,False
+1125,Candidate 1125,candidate1125@mailbox.com,JOB-028,2025-10-14,LinkedIn,72.5,True,True,False,False
+1098,Candidate 1098,candidate1098@mailbox.com,JOB-027,2025-07-12,Referral,70.4,True,False,False,False
+852,Candidate 852,candidate852@mailbox.com,JOB-022,2025-01-15,Job Board,70.8,True,False,False,False
+1189,Candidate 1189,candidate1189@mailbox.com,JOB-029,2025-11-17,Job Board,62.0,False,False,False,False
+492,Candidate 492,candidate492@mailbox.com,JOB-014,2025-03-17,Agency,49.5,False,False,False,False
+684,Candidate 684,candidate684@mailbox.com,JOB-018,2025-07-13,Job Board,57.1,True,True,True,True
+149,Candidate 149,candidate149@mailbox.com,JOB-004,2025-11-05,Referral,76.4,False,False,False,False
+583,Candidate 583,candidate583@mailbox.com,JOB-016,2025-01-19,Career Site,61.5,False,False,False,False
+9,Candidate 9,candidate9@mailbox.com,JOB-001,2025-09-01,Referral,65.8,True,True,False,False
+373,Candidate 373,candidate373@mailbox.com,JOB-010,2025-07-21,Job Board,56.6,True,False,False,False
+626,Candidate 626,candidate626@mailbox.com,JOB-017,2025-02-28,Career Site,42.0,False,False,False,False
+121,Candidate 121,candidate121@mailbox.com,JOB-003,2025-02-19,LinkedIn,52.2,True,True,False,False
+1218,Candidate 1218,candidate1218@mailbox.com,JOB-029,2025-12-05,Campus Drive,54.4,False,False,False,False
+578,Candidate 578,candidate578@mailbox.com,JOB-016,2025-02-26,Referral,49.6,True,True,False,False
+979,Candidate 979,candidate979@mailbox.com,JOB-025,2025-06-10,LinkedIn,51.7,False,False,False,False
+1224,Candidate 1224,candidate1224@mailbox.com,JOB-029,2025-10-28,Agency,53.2,True,False,False,False
+20,Candidate 20,candidate20@mailbox.com,JOB-001,2025-09-09,Job Board,54.4,False,False,False,False
+88,Candidate 88,candidate88@mailbox.com,JOB-003,2025-03-01,Agency,57.6,True,False,False,False
+217,Candidate 217,candidate217@mailbox.com,JOB-006,2025-10-07,Job Board,52.5,True,False,False,False
+260,Candidate 260,candidate260@mailbox.com,JOB-007,2025-10-23,Referral,75.9,True,True,True,False
+431,Candidate 431,candidate431@mailbox.com,JOB-012,2025-10-14,Career Site,76.5,True,False,False,False
+758,Candidate 758,candidate758@mailbox.com,JOB-020,2025-06-21,Job Board,75.7,True,True,True,True
+63,Candidate 63,candidate63@mailbox.com,JOB-002,2025-09-17,Job Board,66.2,True,False,False,False
+731,Candidate 731,candidate731@mailbox.com,JOB-019,2025-11-03,Career Site,65.9,False,False,False,False
+1190,Candidate 1190,candidate1190@mailbox.com,JOB-029,2025-10-29,Career Site,62.2,False,False,False,False
+289,Candidate 289,candidate289@mailbox.com,JOB-007,2025-10-12,Job Board,56.4,False,False,False,False
+603,Candidate 603,candidate603@mailbox.com,JOB-016,2025-02-02,Career Site,77.1,True,False,False,False
+641,Candidate 641,candidate641@mailbox.com,JOB-017,2025-02-23,LinkedIn,36.8,False,False,False,False
+102,Candidate 102,candidate102@mailbox.com,JOB-003,2025-02-21,LinkedIn,72.7,False,False,False,False
+1205,Candidate 1205,candidate1205@mailbox.com,JOB-029,2025-12-03,Job Board,57.4,False,False,False,False
+769,Candidate 769,candidate769@mailbox.com,JOB-020,2025-07-04,LinkedIn,57.3,True,False,False,False
+876,Candidate 876,candidate876@mailbox.com,JOB-022,2025-02-08,Agency,62.7,True,False,False,False
+1194,Candidate 1194,candidate1194@mailbox.com,JOB-029,2025-12-07,Campus Drive,47.6,False,False,False,False
+495,Candidate 495,candidate495@mailbox.com,JOB-014,2025-03-24,Job Board,68.4,False,False,False,False
+983,Candidate 983,candidate983@mailbox.com,JOB-025,2025-07-20,Agency,38.7,False,False,False,False
+672,Candidate 672,candidate672@mailbox.com,JOB-018,2025-07-11,Agency,39.0,False,False,False,False
+1200,Candidate 1200,candidate1200@mailbox.com,JOB-029,2025-11-27,Job Board,68.2,True,False,False,False
+703,Candidate 703,candidate703@mailbox.com,JOB-019,2025-09-29,Job Board,64.0,True,False,False,False
+189,Candidate 189,candidate189@mailbox.com,JOB-005,2025-07-20,LinkedIn,61.6,True,True,True,True
+190,Candidate 190,candidate190@mailbox.com,JOB-005,2025-07-10,Job Board,67.0,True,True,False,False
+199,Candidate 199,candidate199@mailbox.com,JOB-006,2025-10-15,Job Board,74.3,False,False,False,False
+287,Candidate 287,candidate287@mailbox.com,JOB-007,2025-10-01,Agency,69.8,True,True,False,False
+742,Candidate 742,candidate742@mailbox.com,JOB-019,2025-10-19,Job Board,69.5,True,False,False,False
+409,Candidate 409,candidate409@mailbox.com,JOB-012,2025-09-22,Campus Drive,67.3,True,False,False,False
+943,Candidate 943,candidate943@mailbox.com,JOB-024,2025-03-17,Job Board,68.0,True,True,True,True
+433,Candidate 433,candidate433@mailbox.com,JOB-012,2025-09-26,Career Site,51.7,True,True,False,False
+991,Candidate 991,candidate991@mailbox.com,JOB-025,2025-06-19,Agency,41.9,False,False,False,False
+886,Candidate 886,candidate886@mailbox.com,JOB-022,2025-02-12,LinkedIn,50.8,False,False,False,False
+1006,Candidate 1006,candidate1006@mailbox.com,JOB-026,2025-10-18,Referral,61.3,False,False,False,False
+42,Candidate 42,candidate42@mailbox.com,JOB-002,2025-09-09,Career Site,46.6,True,True,False,False
+488,Candidate 488,candidate488@mailbox.com,JOB-014,2025-03-10,Job Board,57.1,True,False,False,False
+305,Candidate 305,candidate305@mailbox.com,JOB-008,2025-04-05,Job Board,60.0,True,True,False,False
+351,Candidate 351,candidate351@mailbox.com,JOB-010,2025-06-13,Career Site,34.4,False,False,False,False
+674,Candidate 674,candidate674@mailbox.com,JOB-018,2025-07-08,Job Board,60.0,False,False,False,False
+100,Candidate 100,candidate100@mailbox.com,JOB-003,2025-02-04,LinkedIn,66.3,True,True,True,True
+522,Candidate 522,candidate522@mailbox.com,JOB-015,2025-10-04,Job Board,54.5,True,True,True,False
+597,Candidate 597,candidate597@mailbox.com,JOB-016,2025-02-16,Job Board,53.1,True,True,True,True
+510,Candidate 510,candidate510@mailbox.com,JOB-015,2025-10-24,Career Site,57.3,True,False,False,False
+155,Candidate 155,candidate155@mailbox.com,JOB-004,2025-10-20,Career Site,64.3,True,True,False,False
+997,Candidate 997,candidate997@mailbox.com,JOB-025,2025-07-04,LinkedIn,61.9,True,True,False,False
+1034,Candidate 1034,candidate1034@mailbox.com,JOB-026,2025-09-25,Job Board,57.8,True,False,False,False
+1023,Candidate 1023,candidate1023@mailbox.com,JOB-026,2025-10-27,Campus Drive,54.0,True,False,False,False
+112,Candidate 112,candidate112@mailbox.com,JOB-003,2025-01-30,Agency,44.0,False,False,False,False
+209,Candidate 209,candidate209@mailbox.com,JOB-006,2025-10-13,LinkedIn,76.1,False,False,False,False
+1007,Candidate 1007,candidate1007@mailbox.com,JOB-026,2025-09-23,Campus Drive,65.4,False,False,False,False
+259,Candidate 259,candidate259@mailbox.com,JOB-007,2025-09-24,Referral,99.0,True,True,True,True
+454,Candidate 454,candidate454@mailbox.com,JOB-013,2025-06-03,LinkedIn,72.7,True,True,True,True
+77,Candidate 77,candidate77@mailbox.com,JOB-002,2025-10-19,Career Site,78.0,True,False,False,False
+229,Candidate 229,candidate229@mailbox.com,JOB-006,2025-10-12,LinkedIn,63.9,False,False,False,False
+1158,Candidate 1158,candidate1158@mailbox.com,JOB-028,2025-10-09,Agency,76.5,False,False,False,False
+903,Candidate 903,candidate903@mailbox.com,JOB-023,2025-12-06,Job Board,82.1,True,True,False,False
+1229,Candidate 1229,candidate1229@mailbox.com,JOB-030,2025-09-03,Career Site,73.5,False,False,False,False
+881,Candidate 881,candidate881@mailbox.com,JOB-022,2025-01-09,Referral,95.3,True,False,False,False
+52,Candidate 52,candidate52@mailbox.com,JOB-002,2025-09-12,Job Board,53.9,True,False,False,False
+727,Candidate 727,candidate727@mailbox.com,JOB-019,2025-10-15,LinkedIn,53.7,True,True,False,False
+561,Candidate 561,candidate561@mailbox.com,JOB-016,2025-02-25,LinkedIn,56.3,True,False,False,False
+1221,Candidate 1221,candidate1221@mailbox.com,JOB-029,2025-12-08,LinkedIn,81.5,False,False,False,False
+675,Candidate 675,candidate675@mailbox.com,JOB-018,2025-06-02,LinkedIn,70.2,True,True,False,False
+284,Candidate 284,candidate284@mailbox.com,JOB-007,2025-10-27,Career Site,81.6,True,True,False,False
+474,Candidate 474,candidate474@mailbox.com,JOB-014,2025-04-15,Job Board,52.6,False,False,False,False
+496,Candidate 496,candidate496@mailbox.com,JOB-014,2025-04-15,Career Site,52.3,True,True,False,False
+384,Candidate 384,candidate384@mailbox.com,JOB-011,2025-07-01,LinkedIn,35.7,True,False,False,False
+465,Candidate 465,candidate465@mailbox.com,JOB-013,2025-05-15,Job Board,56.0,True,False,False,False
+201,Candidate 201,candidate201@mailbox.com,JOB-006,2025-10-22,Job Board,46.5,True,False,False,False
+959,Candidate 959,candidate959@mailbox.com,JOB-024,2025-04-15,Job Board,58.3,False,False,False,False
+580,Candidate 580,candidate580@mailbox.com,JOB-016,2025-02-28,Job Board,54.3,True,True,False,False
+1136,Candidate 1136,candidate1136@mailbox.com,JOB-028,2025-10-17,Job Board,47.8,True,False,False,False
+560,Candidate 560,candidate560@mailbox.com,JOB-016,2025-02-02,Career Site,61.7,True,True,True,True
+608,Candidate 608,candidate608@mailbox.com,JOB-016,2025-02-12,Career Site,52.4,False,False,False,False
+310,Candidate 310,candidate310@mailbox.com,JOB-008,2025-04-05,Job Board,45.7,True,True,True,True
+568,Candidate 568,candidate568@mailbox.com,JOB-016,2025-01-31,LinkedIn,73.1,False,False,False,False
+383,Candidate 383,candidate383@mailbox.com,JOB-011,2025-07-17,Referral,70.8,True,True,False,False
+461,Candidate 461,candidate461@mailbox.com,JOB-013,2025-04-27,Job Board,57.9,True,True,False,False
+212,Candidate 212,candidate212@mailbox.com,JOB-006,2025-09-17,Career Site,60.0,False,False,False,False
+337,Candidate 337,candidate337@mailbox.com,JOB-009,2025-11-26,Agency,74.2,True,True,True,False
+245,Candidate 245,candidate245@mailbox.com,JOB-007,2025-09-24,Agency,40.7,False,False,False,False
+747,Candidate 747,candidate747@mailbox.com,JOB-019,2025-10-22,LinkedIn,51.2,False,False,False,False
+275,Candidate 275,candidate275@mailbox.com,JOB-007,2025-10-06,Campus Drive,86.9,False,False,False,False
+206,Candidate 206,candidate206@mailbox.com,JOB-006,2025-10-19,LinkedIn,85.6,True,False,False,False
+537,Candidate 537,candidate537@mailbox.com,JOB-015,2025-11-09,Campus Drive,62.6,True,False,False,False
+920,Candidate 920,candidate920@mailbox.com,JOB-023,2025-12-16,Campus Drive,60.2,True,True,False,False
+221,Candidate 221,candidate221@mailbox.com,JOB-006,2025-09-28,LinkedIn,83.2,True,True,False,False
+551,Candidate 551,candidate551@mailbox.com,JOB-016,2025-02-03,Agency,49.2,True,True,False,False
+35,Candidate 35,candidate35@mailbox.com,JOB-002,2025-10-15,LinkedIn,43.8,False,False,False,False
+86,Candidate 86,candidate86@mailbox.com,JOB-003,2025-02-13,Job Board,51.9,True,True,False,False
+910,Candidate 910,candidate910@mailbox.com,JOB-023,2025-11-20,Job Board,71.6,True,False,False,False
+157,Candidate 157,candidate157@mailbox.com,JOB-004,2025-11-01,LinkedIn,58.2,True,True,False,False
+822,Candidate 822,candidate822@mailbox.com,JOB-021,2025-05-07,LinkedIn,51.7,True,True,True,True
+460,Candidate 460,candidate460@mailbox.com,JOB-013,2025-05-01,LinkedIn,62.4,True,False,False,False
+1179,Candidate 1179,candidate1179@mailbox.com,JOB-028,2025-10-11,Referral,83.0,True,True,False,False
+868,Candidate 868,candidate868@mailbox.com,JOB-022,2025-02-02,LinkedIn,58.8,False,False,False,False
+585,Candidate 585,candidate585@mailbox.com,JOB-016,2025-01-22,Job Board,57.8,False,False,False,False
+1149,Candidate 1149,candidate1149@mailbox.com,JOB-028,2025-10-14,Career Site,69.7,False,False,False,False
+1058,Candidate 1058,candidate1058@mailbox.com,JOB-027,2025-08-03,Career Site,88.0,True,True,True,False
+1133,Candidate 1133,candidate1133@mailbox.com,JOB-028,2025-10-30,Campus Drive,69.0,True,False,False,False
+547,Candidate 547,candidate547@mailbox.com,JOB-016,2025-01-27,Job Board,59.9,True,True,True,False
+978,Candidate 978,candidate978@mailbox.com,JOB-025,2025-07-14,Referral,62.2,False,False,False,False
+620,Candidate 620,candidate620@mailbox.com,JOB-017,2025-03-16,Job Board,52.1,True,True,True,False
+925,Candidate 925,candidate925@mailbox.com,JOB-024,2025-04-11,LinkedIn,36.4,True,False,False,False
+777,Candidate 777,candidate777@mailbox.com,JOB-020,2025-07-17,Referral,72.1,True,True,True,False
+1228,Candidate 1228,candidate1228@mailbox.com,JOB-030,2025-08-22,Career Site,53.9,False,False,False,False
+702,Candidate 702,candidate702@mailbox.com,JOB-019,2025-10-05,Job Board,55.1,False,False,False,False
+1049,Candidate 1049,candidate1049@mailbox.com,JOB-027,2025-07-16,LinkedIn,71.0,True,True,True,True
+404,Candidate 404,candidate404@mailbox.com,JOB-011,2025-06-25,Job Board,88.8,True,True,True,True
+648,Candidate 648,candidate648@mailbox.com,JOB-017,2025-03-31,Agency,43.3,True,False,False,False
+1014,Candidate 1014,candidate1014@mailbox.com,JOB-026,2025-10-30,Campus Drive,58.6,True,False,False,False
+863,Candidate 863,candidate863@mailbox.com,JOB-022,2025-02-17,Campus Drive,63.7,False,False,False,False
+1223,Candidate 1223,candidate1223@mailbox.com,JOB-029,2025-11-20,Career Site,93.9,True,True,True,False
+548,Candidate 548,candidate548@mailbox.com,JOB-016,2025-01-15,Referral,60.3,False,False,False,False
+135,Candidate 135,candidate135@mailbox.com,JOB-004,2025-10-11,LinkedIn,54.9,False,False,False,False
+573,Candidate 573,candidate573@mailbox.com,JOB-016,2025-02-10,LinkedIn,54.6,True,True,True,False
+874,Candidate 874,candidate874@mailbox.com,JOB-022,2025-01-05,LinkedIn,85.2,False,False,False,False
+1231,Candidate 1231,candidate1231@mailbox.com,JOB-030,2025-07-25,Career Site,34.8,False,False,False,False
+11,Candidate 11,candidate11@mailbox.com,JOB-001,2025-08-08,Referral,76.9,True,False,False,False
+415,Candidate 415,candidate415@mailbox.com,JOB-012,2025-10-22,Job Board,43.9,False,False,False,False
+927,Candidate 927,candidate927@mailbox.com,JOB-024,2025-03-21,LinkedIn,69.9,True,True,True,False
+348,Candidate 348,candidate348@mailbox.com,JOB-009,2025-11-30,Career Site,59.4,True,False,False,False
+867,Candidate 867,candidate867@mailbox.com,JOB-022,2025-01-11,Referral,76.3,False,False,False,False
+862,Candidate 862,candidate862@mailbox.com,JOB-022,2025-02-10,Job Board,60.8,False,False,False,False
+1082,Candidate 1082,candidate1082@mailbox.com,JOB-027,2025-07-31,Campus Drive,59.3,False,False,False,False
+904,Candidate 904,candidate904@mailbox.com,JOB-023,2025-11-14,Career Site,41.3,True,False,False,False
+521,Candidate 521,candidate521@mailbox.com,JOB-015,2025-11-09,Referral,82.9,True,False,False,False
+105,Candidate 105,candidate105@mailbox.com,JOB-003,2025-02-03,Job Board,78.4,False,False,False,False
+356,Candidate 356,candidate356@mailbox.com,JOB-010,2025-07-02,Job Board,72.0,True,False,False,False
+721,Candidate 721,candidate721@mailbox.com,JOB-019,2025-10-08,Career Site,47.3,True,False,False,False
+526,Candidate 526,candidate526@mailbox.com,JOB-015,2025-10-30,Referral,85.3,True,False,False,False
+1156,Candidate 1156,candidate1156@mailbox.com,JOB-028,2025-10-21,Job Board,58.0,False,False,False,False
+953,Candidate 953,candidate953@mailbox.com,JOB-024,2025-04-13,LinkedIn,62.9,False,False,False,False
+494,Candidate 494,candidate494@mailbox.com,JOB-014,2025-03-10,Referral,65.4,True,True,True,True
+1222,Candidate 1222,candidate1222@mailbox.com,JOB-029,2025-10-28,Career Site,37.8,False,False,False,False
+687,Candidate 687,candidate687@mailbox.com,JOB-019,2025-10-28,Agency,63.7,True,True,False,False
+760,Candidate 760,candidate760@mailbox.com,JOB-020,2025-07-10,Referral,62.5,True,False,False,False
+140,Candidate 140,candidate140@mailbox.com,JOB-004,2025-10-07,Agency,62.8,True,False,False,False
+405,Candidate 405,candidate405@mailbox.com,JOB-011,2025-06-24,Career Site,70.3,True,True,False,False
+840,Candidate 840,candidate840@mailbox.com,JOB-021,2025-05-28,Job Board,79.9,True,True,False,False
+166,Candidate 166,candidate166@mailbox.com,JOB-005,2025-07-09,Job Board,87.0,True,True,False,False
+842,Candidate 842,candidate842@mailbox.com,JOB-021,2025-06-14,Referral,75.9,True,True,True,True
+227,Candidate 227,candidate227@mailbox.com,JOB-006,2025-09-16,LinkedIn,87.6,False,False,False,False
+1177,Candidate 1177,candidate1177@mailbox.com,JOB-028,2025-10-24,Job Board,80.3,False,False,False,False
+181,Candidate 181,candidate181@mailbox.com,JOB-005,2025-07-02,LinkedIn,77.4,True,True,False,False
+192,Candidate 192,candidate192@mailbox.com,JOB-005,2025-07-13,Referral,72.7,False,False,False,False
+307,Candidate 307,candidate307@mailbox.com,JOB-008,2025-04-19,Career Site,72.6,False,False,False,False
+617,Candidate 617,candidate617@mailbox.com,JOB-017,2025-02-17,LinkedIn,61.9,False,False,False,False
+917,Candidate 917,candidate917@mailbox.com,JOB-023,2025-11-26,Job Board,53.3,True,True,False,False
+1104,Candidate 1104,candidate1104@mailbox.com,JOB-027,2025-06-24,Career Site,87.3,True,True,True,True
+1012,Candidate 1012,candidate1012@mailbox.com,JOB-026,2025-10-17,Agency,60.7,True,True,True,True
+778,Candidate 778,candidate778@mailbox.com,JOB-020,2025-07-23,LinkedIn,43.1,False,False,False,False
+972,Candidate 972,candidate972@mailbox.com,JOB-024,2025-03-07,Job Board,50.2,False,False,False,False
+730,Candidate 730,candidate730@mailbox.com,JOB-019,2025-11-03,Referral,65.3,True,True,False,False
+765,Candidate 765,candidate765@mailbox.com,JOB-020,2025-07-01,Career Site,67.4,False,False,False,False
+1120,Candidate 1120,candidate1120@mailbox.com,JOB-028,2025-11-02,Career Site,58.3,True,True,True,True
+832,Candidate 832,candidate832@mailbox.com,JOB-021,2025-05-14,Career Site,67.0,True,False,False,False
+1086,Candidate 1086,candidate1086@mailbox.com,JOB-027,2025-07-10,Career Site,57.9,True,False,False,False
+243,Candidate 243,candidate243@mailbox.com,JOB-007,2025-10-15,Job Board,27.6,False,False,False,False
+18,Candidate 18,candidate18@mailbox.com,JOB-001,2025-09-01,Referral,73.8,False,False,False,False
+376,Candidate 376,candidate376@mailbox.com,JOB-010,2025-07-13,LinkedIn,73.3,False,False,False,False
+542,Candidate 542,candidate542@mailbox.com,JOB-015,2025-11-12,Campus Drive,79.1,False,False,False,False
+755,Candidate 755,candidate755@mailbox.com,JOB-020,2025-07-26,Job Board,87.7,True,True,False,False
+660,Candidate 660,candidate660@mailbox.com,JOB-018,2025-06-15,Career Site,70.5,True,False,False,False
+208,Candidate 208,candidate208@mailbox.com,JOB-006,2025-09-24,LinkedIn,65.0,True,True,False,False
+1131,Candidate 1131,candidate1131@mailbox.com,JOB-028,2025-11-08,Career Site,51.5,True,True,False,False
+396,Candidate 396,candidate396@mailbox.com,JOB-011,2025-07-21,Agency,44.7,True,False,False,False
+698,Candidate 698,candidate698@mailbox.com,JOB-019,2025-10-08,Job Board,68.9,False,False,False,False
+276,Candidate 276,candidate276@mailbox.com,JOB-007,2025-10-23,Job Board,45.9,True,True,True,True
+640,Candidate 640,candidate640@mailbox.com,JOB-017,2025-03-27,Agency,78.4,False,False,False,False
+346,Candidate 346,candidate346@mailbox.com,JOB-009,2025-12-23,Career Site,56.6,True,False,False,False
+1215,Candidate 1215,candidate1215@mailbox.com,JOB-029,2025-11-18,Campus Drive,50.2,True,False,False,False
+633,Candidate 633,candidate633@mailbox.com,JOB-017,2025-02-22,LinkedIn,51.9,False,False,False,False
+517,Candidate 517,candidate517@mailbox.com,JOB-015,2025-10-09,Job Board,69.1,False,False,False,False
+341,Candidate 341,candidate341@mailbox.com,JOB-009,2025-12-22,Referral,81.9,True,True,True,False
+176,Candidate 176,candidate176@mailbox.com,JOB-005,2025-07-22,Job Board,53.1,True,False,False,False
+38,Candidate 38,candidate38@mailbox.com,JOB-002,2025-10-15,Agency,47.0,True,False,False,False
+321,Candidate 321,candidate321@mailbox.com,JOB-008,2025-04-23,LinkedIn,58.9,False,False,False,False
+882,Candidate 882,candidate882@mailbox.com,JOB-022,2025-01-26,LinkedIn,73.8,True,False,False,False
+1010,Candidate 1010,candidate1010@mailbox.com,JOB-026,2025-09-25,LinkedIn,72.9,True,True,False,False
+708,Candidate 708,candidate708@mailbox.com,JOB-019,2025-10-01,Career Site,51.2,True,True,False,False
+425,Candidate 425,candidate425@mailbox.com,JOB-012,2025-09-20,Job Board,46.1,False,False,False,False
+1087,Candidate 1087,candidate1087@mailbox.com,JOB-027,2025-07-22,LinkedIn,69.1,False,False,False,False
+921,Candidate 921,candidate921@mailbox.com,JOB-023,2025-12-02,Career Site,52.5,True,True,True,True
+394,Candidate 394,candidate394@mailbox.com,JOB-011,2025-06-14,Campus Drive,56.2,False,False,False,False
+831,Candidate 831,candidate831@mailbox.com,JOB-021,2025-06-05,Campus Drive,66.1,True,False,False,False
+1256,Candidate 1256,candidate1256@mailbox.com,JOB-030,2025-08-12,Referral,77.6,True,True,True,False
+1116,Candidate 1116,candidate1116@mailbox.com,JOB-028,2025-10-26,Career Site,46.2,False,False,False,False
+330,Candidate 330,candidate330@mailbox.com,JOB-009,2025-12-08,LinkedIn,66.2,False,False,False,False
+453,Candidate 453,candidate453@mailbox.com,JOB-013,2025-06-03,Job Board,69.5,False,False,False,False
+327,Candidate 327,candidate327@mailbox.com,JOB-009,2025-12-20,Agency,45.1,True,True,False,False
+864,Candidate 864,candidate864@mailbox.com,JOB-022,2025-01-07,Referral,79.3,False,False,False,False
+845,Candidate 845,candidate845@mailbox.com,JOB-021,2025-06-15,LinkedIn,75.5,True,True,False,False
+1226,Candidate 1226,candidate1226@mailbox.com,JOB-029,2025-10-29,LinkedIn,81.4,False,False,False,False
+992,Candidate 992,candidate992@mailbox.com,JOB-025,2025-06-28,Career Site,43.0,False,False,False,False
+60,Candidate 60,candidate60@mailbox.com,JOB-002,2025-10-08,Job Board,83.3,False,False,False,False
+14,Candidate 14,candidate14@mailbox.com,JOB-001,2025-09-16,LinkedIn,50.5,True,False,False,False
+931,Candidate 931,candidate931@mailbox.com,JOB-024,2025-04-17,Career Site,68.7,True,True,False,False
+1117,Candidate 1117,candidate1117@mailbox.com,JOB-028,2025-10-28,Referral,99.0,True,False,False,False
+753,Candidate 753,candidate753@mailbox.com,JOB-020,2025-06-26,Agency,81.1,True,True,True,True
+531,Candidate 531,candidate531@mailbox.com,JOB-015,2025-10-23,LinkedIn,59.0,True,False,False,False
+823,Candidate 823,candidate823@mailbox.com,JOB-021,2025-05-05,Career Site,63.5,False,False,False,False
+922,Candidate 922,candidate922@mailbox.com,JOB-023,2025-11-07,LinkedIn,62.3,False,False,False,False
+937,Candidate 937,candidate937@mailbox.com,JOB-024,2025-03-21,Job Board,62.1,False,False,False,False
+92,Candidate 92,candidate92@mailbox.com,JOB-003,2025-01-27,Referral,56.9,False,False,False,False
+447,Candidate 447,candidate447@mailbox.com,JOB-013,2025-05-13,Agency,60.7,True,True,True,False
+323,Candidate 323,candidate323@mailbox.com,JOB-009,2025-11-20,Agency,52.7,False,False,False,False
+859,Candidate 859,candidate859@mailbox.com,JOB-022,2025-01-27,Career Site,93.5,True,True,True,True
+332,Candidate 332,candidate332@mailbox.com,JOB-009,2025-11-24,LinkedIn,63.6,True,True,True,True
+681,Candidate 681,candidate681@mailbox.com,JOB-018,2025-07-11,Agency,70.8,True,False,False,False
+513,Candidate 513,candidate513@mailbox.com,JOB-015,2025-10-05,LinkedIn,69.6,False,False,False,False
+54,Candidate 54,candidate54@mailbox.com,JOB-002,2025-09-07,Referral,66.5,True,True,False,False
+590,Candidate 590,candidate590@mailbox.com,JOB-016,2025-01-15,LinkedIn,55.7,False,False,False,False
+4,Candidate 4,candidate4@mailbox.com,JOB-001,2025-09-19,Job Board,45.4,True,True,True,False
+1017,Candidate 1017,candidate1017@mailbox.com,JOB-026,2025-10-19,LinkedIn,75.2,False,False,False,False
+529,Candidate 529,candidate529@mailbox.com,JOB-015,2025-10-19,Agency,40.2,False,False,False,False
+257,Candidate 257,candidate257@mailbox.com,JOB-007,2025-09-19,Job Board,51.4,True,True,False,False
+49,Candidate 49,candidate49@mailbox.com,JOB-002,2025-09-11,Job Board,84.0,False,False,False,False
+621,Candidate 621,candidate621@mailbox.com,JOB-017,2025-02-23,Campus Drive,80.6,True,False,False,False
+1110,Candidate 1110,candidate1110@mailbox.com,JOB-027,2025-07-25,Job Board,58.2,True,True,False,False
+216,Candidate 216,candidate216@mailbox.com,JOB-006,2025-10-16,LinkedIn,83.8,False,False,False,False
+369,Candidate 369,candidate369@mailbox.com,JOB-010,2025-07-12,Career Site,61.8,False,False,False,False
+1144,Candidate 1144,candidate1144@mailbox.com,JOB-028,2025-11-20,Career Site,79.2,False,False,False,False
+73,Candidate 73,candidate73@mailbox.com,JOB-002,2025-10-12,Career Site,46.0,True,True,False,False
+557,Candidate 557,candidate557@mailbox.com,JOB-016,2025-02-11,Job Board,35.4,True,True,False,False
+714,Candidate 714,candidate714@mailbox.com,JOB-019,2025-10-24,LinkedIn,78.8,True,True,False,False
+3,Candidate 3,candidate3@mailbox.com,JOB-001,2025-08-24,Campus Drive,54.5,False,False,False,False
+1147,Candidate 1147,candidate1147@mailbox.com,JOB-028,2025-11-10,Job Board,64.2,True,True,False,False
+945,Candidate 945,candidate945@mailbox.com,JOB-024,2025-04-08,LinkedIn,65.3,False,False,False,False
+242,Candidate 242,candidate242@mailbox.com,JOB-007,2025-10-11,Campus Drive,67.1,False,False,False,False
+700,Candidate 700,candidate700@mailbox.com,JOB-019,2025-10-07,Job Board,46.1,False,False,False,False
+1206,Candidate 1206,candidate1206@mailbox.com,JOB-029,2025-11-14,Career Site,41.3,False,False,False,False
+1238,Candidate 1238,candidate1238@mailbox.com,JOB-030,2025-08-27,Agency,40.2,False,False,False,False
+1056,Candidate 1056,candidate1056@mailbox.com,JOB-027,2025-07-18,LinkedIn,51.4,True,True,True,False
+576,Candidate 576,candidate576@mailbox.com,JOB-016,2025-02-03,Career Site,70.2,True,True,True,True
+1030,Candidate 1030,candidate1030@mailbox.com,JOB-026,2025-10-31,Agency,40.8,False,False,False,False
+630,Candidate 630,candidate630@mailbox.com,JOB-017,2025-03-04,LinkedIn,74.1,False,False,False,False
+1099,Candidate 1099,candidate1099@mailbox.com,JOB-027,2025-07-14,Career Site,86.5,True,True,True,True
+865,Candidate 865,candidate865@mailbox.com,JOB-022,2025-02-14,Career Site,52.3,False,False,False,False
+1045,Candidate 1045,candidate1045@mailbox.com,JOB-026,2025-10-18,Job Board,76.9,False,False,False,False
+941,Candidate 941,candidate941@mailbox.com,JOB-024,2025-03-13,Job Board,50.9,True,True,True,False
+427,Candidate 427,candidate427@mailbox.com,JOB-012,2025-09-14,LinkedIn,38.3,False,False,False,False
+74,Candidate 74,candidate74@mailbox.com,JOB-002,2025-10-08,Career Site,71.4,True,True,False,False
+118,Candidate 118,candidate118@mailbox.com,JOB-003,2025-02-01,Job Board,74.7,False,False,False,False
+436,Candidate 436,candidate436@mailbox.com,JOB-013,2025-05-27,LinkedIn,59.7,True,False,False,False
+1124,Candidate 1124,candidate1124@mailbox.com,JOB-028,2025-11-07,LinkedIn,64.0,False,False,False,False
+948,Candidate 948,candidate948@mailbox.com,JOB-024,2025-04-14,Job Board,58.3,False,False,False,False
+1150,Candidate 1150,candidate1150@mailbox.com,JOB-028,2025-10-25,Agency,78.4,True,False,False,False
+368,Candidate 368,candidate368@mailbox.com,JOB-010,2025-07-14,Referral,90.6,True,False,False,False
+6,Candidate 6,candidate6@mailbox.com,JOB-001,2025-09-05,LinkedIn,82.6,False,False,False,False
+1175,Candidate 1175,candidate1175@mailbox.com,JOB-028,2025-10-09,Referral,66.0,True,False,False,False
+1193,Candidate 1193,candidate1193@mailbox.com,JOB-029,2025-11-07,LinkedIn,42.4,False,False,False,False
+1107,Candidate 1107,candidate1107@mailbox.com,JOB-027,2025-07-29,LinkedIn,59.6,False,False,False,False
+942,Candidate 942,candidate942@mailbox.com,JOB-024,2025-03-25,Career Site,79.1,True,True,True,True
+331,Candidate 331,candidate331@mailbox.com,JOB-009,2025-12-22,Agency,39.6,True,False,False,False
+875,Candidate 875,candidate875@mailbox.com,JOB-022,2025-01-23,Career Site,75.2,False,False,False,False
+871,Candidate 871,candidate871@mailbox.com,JOB-022,2025-01-21,Referral,67.4,False,False,False,False
+12,Candidate 12,candidate12@mailbox.com,JOB-001,2025-09-05,Job Board,64.3,False,False,False,False
+536,Candidate 536,candidate536@mailbox.com,JOB-015,2025-10-05,Job Board,52.9,False,False,False,False
+483,Candidate 483,candidate483@mailbox.com,JOB-014,2025-03-20,Job Board,77.7,True,True,True,True
+333,Candidate 333,candidate333@mailbox.com,JOB-009,2025-12-23,Career Site,37.2,False,False,False,False
+766,Candidate 766,candidate766@mailbox.com,JOB-020,2025-07-14,Job Board,58.6,True,False,False,False
+440,Candidate 440,candidate440@mailbox.com,JOB-013,2025-05-04,LinkedIn,50.1,True,True,False,False
+265,Candidate 265,candidate265@mailbox.com,JOB-007,2025-10-08,Career Site,44.6,False,False,False,False
+656,Candidate 656,candidate656@mailbox.com,JOB-017,2025-03-03,Career Site,61.1,False,False,False,False
+57,Candidate 57,candidate57@mailbox.com,JOB-002,2025-09-14,LinkedIn,56.6,True,False,False,False
+251,Candidate 251,candidate251@mailbox.com,JOB-007,2025-10-01,LinkedIn,79.8,True,True,True,False
+647,Candidate 647,candidate647@mailbox.com,JOB-017,2025-03-26,Referral,73.5,True,True,True,True
+1207,Candidate 1207,candidate1207@mailbox.com,JOB-029,2025-12-05,LinkedIn,84.4,True,True,True,True
+55,Candidate 55,candidate55@mailbox.com,JOB-002,2025-09-11,Campus Drive,52.0,False,False,False,False
+949,Candidate 949,candidate949@mailbox.com,JOB-024,2025-03-10,LinkedIn,69.2,True,False,False,False
+234,Candidate 234,candidate234@mailbox.com,JOB-006,2025-09-24,Agency,45.5,True,False,False,False
+791,Candidate 791,candidate791@mailbox.com,JOB-021,2025-05-14,LinkedIn,70.4,False,False,False,False
+85,Candidate 85,candidate85@mailbox.com,JOB-003,2025-02-13,Job Board,51.6,False,False,False,False
+1248,Candidate 1248,candidate1248@mailbox.com,JOB-030,2025-08-23,Agency,60.5,True,True,True,False
+645,Candidate 645,candidate645@mailbox.com,JOB-017,2025-03-31,Job Board,62.6,False,False,False,False
+1209,Candidate 1209,candidate1209@mailbox.com,JOB-029,2025-11-11,LinkedIn,60.5,True,True,True,True
+1235,Candidate 1235,candidate1235@mailbox.com,JOB-030,2025-08-29,Referral,86.6,True,True,True,False
+126,Candidate 126,candidate126@mailbox.com,JOB-003,2025-03-01,Agency,58.9,True,True,False,False
+712,Candidate 712,candidate712@mailbox.com,JOB-019,2025-10-07,Agency,54.0,True,False,False,False
+188,Candidate 188,candidate188@mailbox.com,JOB-005,2025-07-06,Job Board,60.0,True,True,True,False
+555,Candidate 555,candidate555@mailbox.com,JOB-016,2025-01-24,Job Board,82.7,False,False,False,False
+854,Candidate 854,candidate854@mailbox.com,JOB-022,2025-01-19,Agency,79.0,True,False,False,False
+152,Candidate 152,candidate152@mailbox.com,JOB-004,2025-10-25,Job Board,60.4,True,True,True,False
+933,Candidate 933,candidate933@mailbox.com,JOB-024,2025-04-17,Career Site,52.9,True,False,False,False
+913,Candidate 913,candidate913@mailbox.com,JOB-023,2025-11-22,Referral,55.0,True,False,False,False
+389,Candidate 389,candidate389@mailbox.com,JOB-011,2025-07-13,Referral,47.4,True,True,True,True
+138,Candidate 138,candidate138@mailbox.com,JOB-004,2025-10-26,LinkedIn,80.6,False,False,False,False
+798,Candidate 798,candidate798@mailbox.com,JOB-021,2025-06-13,LinkedIn,84.3,True,True,True,True
+173,Candidate 173,candidate173@mailbox.com,JOB-005,2025-06-14,Job Board,54.7,False,False,False,False
+784,Candidate 784,candidate784@mailbox.com,JOB-021,2025-06-15,Job Board,59.0,True,True,True,True
+1251,Candidate 1251,candidate1251@mailbox.com,JOB-030,2025-08-17,Agency,54.6,False,False,False,False
+676,Candidate 676,candidate676@mailbox.com,JOB-018,2025-07-12,Referral,64.3,True,True,False,False
+1024,Candidate 1024,candidate1024@mailbox.com,JOB-026,2025-09-24,Referral,75.9,False,False,False,False
+456,Candidate 456,candidate456@mailbox.com,JOB-013,2025-05-27,Campus Drive,76.3,True,False,False,False
+224,Candidate 224,candidate224@mailbox.com,JOB-006,2025-10-07,Agency,51.1,True,False,False,False
+701,Candidate 701,candidate701@mailbox.com,JOB-019,2025-09-29,Job Board,70.6,True,True,False,False
+957,Candidate 957,candidate957@mailbox.com,JOB-024,2025-04-12,LinkedIn,83.9,True,False,False,False
+178,Candidate 178,candidate178@mailbox.com,JOB-005,2025-06-20,Job Board,72.0,False,False,False,False
+693,Candidate 693,candidate693@mailbox.com,JOB-019,2025-11-04,Job Board,72.0,False,False,False,False
+841,Candidate 841,candidate841@mailbox.com,JOB-021,2025-05-19,LinkedIn,64.4,False,False,False,False
+637,Candidate 637,candidate637@mailbox.com,JOB-017,2025-02-20,Referral,81.5,False,False,False,False
+375,Candidate 375,candidate375@mailbox.com,JOB-010,2025-06-25,Career Site,60.9,True,True,True,False
+528,Candidate 528,candidate528@mailbox.com,JOB-015,2025-10-24,Career Site,71.5,True,False,False,False
+1043,Candidate 1043,candidate1043@mailbox.com,JOB-026,2025-11-03,LinkedIn,89.5,False,False,False,False
+794,Candidate 794,candidate794@mailbox.com,JOB-021,2025-05-29,Referral,66.6,False,False,False,False
+1192,Candidate 1192,candidate1192@mailbox.com,JOB-029,2025-11-26,Job Board,62.9,False,False,False,False
+300,Candidate 300,candidate300@mailbox.com,JOB-008,2025-04-30,LinkedIn,27.8,True,False,False,False
+161,Candidate 161,candidate161@mailbox.com,JOB-005,2025-07-01,LinkedIn,81.2,True,True,False,False
+535,Candidate 535,candidate535@mailbox.com,JOB-015,2025-11-13,LinkedIn,61.9,True,True,True,True
+51,Candidate 51,candidate51@mailbox.com,JOB-002,2025-10-15,LinkedIn,65.8,False,False,False,False
+928,Candidate 928,candidate928@mailbox.com,JOB-024,2025-04-19,LinkedIn,30.9,False,False,False,False
+792,Candidate 792,candidate792@mailbox.com,JOB-021,2025-05-13,LinkedIn,71.0,True,False,False,False
+888,Candidate 888,candidate888@mailbox.com,JOB-022,2025-01-08,Campus Drive,37.7,True,True,False,False
+828,Candidate 828,candidate828@mailbox.com,JOB-021,2025-05-29,LinkedIn,50.2,False,False,False,False
+33,Candidate 33,candidate33@mailbox.com,JOB-002,2025-10-16,Campus Drive,48.0,True,True,True,True
+258,Candidate 258,candidate258@mailbox.com,JOB-007,2025-10-29,Referral,92.0,True,True,False,False
+239,Candidate 239,candidate239@mailbox.com,JOB-006,2025-09-20,Referral,76.0,False,False,False,False
+932,Candidate 932,candidate932@mailbox.com,JOB-024,2025-03-14,Career Site,59.6,True,True,True,True
+818,Candidate 818,candidate818@mailbox.com,JOB-021,2025-05-13,LinkedIn,37.5,False,False,False,False
+355,Candidate 355,candidate355@mailbox.com,JOB-010,2025-07-15,Job Board,76.3,True,True,False,False
+1233,Candidate 1233,candidate1233@mailbox.com,JOB-030,2025-08-08,Career Site,52.8,True,False,False,False
+487,Candidate 487,candidate487@mailbox.com,JOB-014,2025-03-18,LinkedIn,91.8,False,False,False,False
+1254,Candidate 1254,candidate1254@mailbox.com,JOB-030,2025-08-05,Career Site,55.6,True,False,False,False
+709,Candidate 709,candidate709@mailbox.com,JOB-019,2025-10-22,Referral,87.1,True,True,True,True
+605,Candidate 605,candidate605@mailbox.com,JOB-016,2025-02-12,LinkedIn,55.2,True,True,True,False
+995,Candidate 995,candidate995@mailbox.com,JOB-025,2025-07-05,Job Board,86.5,True,True,False,False
+724,Candidate 724,candidate724@mailbox.com,JOB-019,2025-10-30,Job Board,81.5,True,True,False,False
+475,Candidate 475,candidate475@mailbox.com,JOB-014,2025-03-21,Referral,48.5,False,False,False,False
+944,Candidate 944,candidate944@mailbox.com,JOB-024,2025-03-27,Job Board,64.5,False,False,False,False
+473,Candidate 473,candidate473@mailbox.com,JOB-014,2025-04-02,LinkedIn,63.3,True,True,True,False
+1225,Candidate 1225,candidate1225@mailbox.com,JOB-029,2025-10-29,Job Board,56.0,True,False,False,False
+562,Candidate 562,candidate562@mailbox.com,JOB-016,2025-01-28,Job Board,38.9,False,False,False,False
+530,Candidate 530,candidate530@mailbox.com,JOB-015,2025-10-06,Career Site,68.3,True,False,False,False
+679,Candidate 679,candidate679@mailbox.com,JOB-018,2025-06-08,Career Site,55.5,True,True,False,False
+893,Candidate 893,candidate893@mailbox.com,JOB-023,2025-11-25,Referral,90.9,True,True,True,True
+809,Candidate 809,candidate809@mailbox.com,JOB-021,2025-05-15,Referral,72.7,False,False,False,False
+673,Candidate 673,candidate673@mailbox.com,JOB-018,2025-07-09,LinkedIn,58.3,True,True,False,False
+711,Candidate 711,candidate711@mailbox.com,JOB-019,2025-10-08,Career Site,25.1,False,False,False,False
+1015,Candidate 1015,candidate1015@mailbox.com,JOB-026,2025-10-12,LinkedIn,45.9,True,False,False,False
+779,Candidate 779,candidate779@mailbox.com,JOB-020,2025-06-24,LinkedIn,77.5,True,True,False,False
+582,Candidate 582,candidate582@mailbox.com,JOB-016,2025-02-09,Referral,78.5,True,True,False,False
+1072,Candidate 1072,candidate1072@mailbox.com,JOB-027,2025-07-03,Job Board,66.4,True,True,False,False
+434,Candidate 434,candidate434@mailbox.com,JOB-012,2025-10-06,LinkedIn,79.9,False,False,False,False
+1227,Candidate 1227,candidate1227@mailbox.com,JOB-029,2025-11-26,LinkedIn,75.1,True,True,True,True
+918,Candidate 918,candidate918@mailbox.com,JOB-023,2025-11-23,Job Board,39.1,False,False,False,False
+1038,Candidate 1038,candidate1038@mailbox.com,JOB-026,2025-11-03,LinkedIn,94.0,True,True,True,False
+776,Candidate 776,candidate776@mailbox.com,JOB-020,2025-06-30,LinkedIn,65.1,True,False,False,False
+493,Candidate 493,candidate493@mailbox.com,JOB-014,2025-04-20,Job Board,55.0,False,False,False,False
+386,Candidate 386,candidate386@mailbox.com,JOB-011,2025-07-27,LinkedIn,76.0,True,True,True,True
+282,Candidate 282,candidate282@mailbox.com,JOB-007,2025-10-27,Career Site,60.0,True,True,True,True
+835,Candidate 835,candidate835@mailbox.com,JOB-021,2025-06-13,LinkedIn,88.3,True,True,True,True
+484,Candidate 484,candidate484@mailbox.com,JOB-014,2025-04-18,LinkedIn,77.3,True,True,False,False
+283,Candidate 283,candidate283@mailbox.com,JOB-007,2025-10-04,LinkedIn,55.0,False,False,False,False
+438,Candidate 438,candidate438@mailbox.com,JOB-013,2025-04-24,LinkedIn,74.1,True,False,False,False
+598,Candidate 598,candidate598@mailbox.com,JOB-016,2025-02-04,Job Board,62.1,True,False,False,False
+1018,Candidate 1018,candidate1018@mailbox.com,JOB-026,2025-09-29,Referral,65.4,True,False,False,False
+786,Candidate 786,candidate786@mailbox.com,JOB-021,2025-06-03,LinkedIn,69.6,True,False,False,False
+572,Candidate 572,candidate572@mailbox.com,JOB-016,2025-02-02,Job Board,34.5,False,False,False,False
+814,Candidate 814,candidate814@mailbox.com,JOB-021,2025-06-12,Career Site,62.5,True,False,False,False
+1245,Candidate 1245,candidate1245@mailbox.com,JOB-030,2025-08-02,LinkedIn,60.3,False,False,False,False
+1060,Candidate 1060,candidate1060@mailbox.com,JOB-027,2025-08-03,Agency,56.2,False,False,False,False
+1195,Candidate 1195,candidate1195@mailbox.com,JOB-029,2025-11-08,LinkedIn,43.4,False,False,False,False
+122,Candidate 122,candidate122@mailbox.com,JOB-003,2025-02-07,LinkedIn,71.9,True,True,True,True
+595,Candidate 595,candidate595@mailbox.com,JOB-016,2025-01-27,Campus Drive,71.5,True,False,False,False
+17,Candidate 17,candidate17@mailbox.com,JOB-001,2025-08-17,LinkedIn,35.2,True,True,False,False
+1242,Candidate 1242,candidate1242@mailbox.com,JOB-030,2025-08-23,Job Board,51.8,True,True,True,True
+1127,Candidate 1127,candidate1127@mailbox.com,JOB-028,2025-10-16,Referral,82.7,False,False,False,False
+1247,Candidate 1247,candidate1247@mailbox.com,JOB-030,2025-08-07,Job Board,64.9,False,False,False,False
+1198,Candidate 1198,candidate1198@mailbox.com,JOB-029,2025-11-20,Career Site,49.8,False,False,False,False
+294,Candidate 294,candidate294@mailbox.com,JOB-008,2025-05-09,Job Board,68.5,True,False,False,False
+1028,Candidate 1028,candidate1028@mailbox.com,JOB-026,2025-10-20,LinkedIn,42.3,True,False,False,False
+762,Candidate 762,candidate762@mailbox.com,JOB-020,2025-07-13,LinkedIn,46.5,True,True,True,False
+107,Candidate 107,candidate107@mailbox.com,JOB-003,2025-03-01,Agency,39.8,False,False,False,False
+24,Candidate 24,candidate24@mailbox.com,JOB-002,2025-10-13,LinkedIn,54.3,True,False,False,False
+70,Candidate 70,candidate70@mailbox.com,JOB-002,2025-09-23,LinkedIn,46.8,True,False,False,False
+720,Candidate 720,candidate720@mailbox.com,JOB-019,2025-09-21,Agency,46.0,True,False,False,False
+940,Candidate 940,candidate940@mailbox.com,JOB-024,2025-03-08,Referral,73.6,True,True,False,False
+1022,Candidate 1022,candidate1022@mailbox.com,JOB-026,2025-09-28,LinkedIn,88.8,True,False,False,False
+1092,Candidate 1092,candidate1092@mailbox.com,JOB-027,2025-07-22,Career Site,68.1,True,True,True,True
+104,Candidate 104,candidate104@mailbox.com,JOB-003,2025-02-13,Agency,64.0,False,False,False,False
+556,Candidate 556,candidate556@mailbox.com,JOB-016,2025-02-24,Job Board,47.0,False,False,False,False
+1074,Candidate 1074,candidate1074@mailbox.com,JOB-027,2025-07-12,Campus Drive,46.8,False,False,False,False
+898,Candidate 898,candidate898@mailbox.com,JOB-023,2025-12-09,Career Site,59.8,True,True,True,True
+671,Candidate 671,candidate671@mailbox.com,JOB-018,2025-07-11,LinkedIn,59.7,True,True,True,False
+1186,Candidate 1186,candidate1186@mailbox.com,JOB-029,2025-11-02,LinkedIn,62.1,True,True,False,False
+75,Candidate 75,candidate75@mailbox.com,JOB-002,2025-10-09,LinkedIn,62.5,False,False,False,False
+508,Candidate 508,candidate508@mailbox.com,JOB-015,2025-11-04,Job Board,53.5,True,True,False,False
+1139,Candidate 1139,candidate1139@mailbox.com,JOB-028,2025-11-20,Agency,58.4,True,True,False,False
+219,Candidate 219,candidate219@mailbox.com,JOB-006,2025-10-22,Job Board,76.8,True,False,False,False
+1115,Candidate 1115,candidate1115@mailbox.com,JOB-028,2025-11-22,LinkedIn,47.2,True,True,True,False
+813,Candidate 813,candidate813@mailbox.com,JOB-021,2025-06-13,Career Site,33.0,False,False,False,False
+266,Candidate 266,candidate266@mailbox.com,JOB-007,2025-10-19,Job Board,48.2,True,False,False,False
+666,Candidate 666,candidate666@mailbox.com,JOB-018,2025-06-04,Job Board,66.8,True,True,True,True
+820,Candidate 820,candidate820@mailbox.com,JOB-021,2025-05-24,Campus Drive,74.3,False,False,False,False
+435,Candidate 435,candidate435@mailbox.com,JOB-013,2025-05-09,Agency,67.0,True,False,False,False
+111,Candidate 111,candidate111@mailbox.com,JOB-003,2025-02-10,Referral,71.2,True,True,True,False
+802,Candidate 802,candidate802@mailbox.com,JOB-021,2025-05-02,Job Board,66.3,True,False,False,False
+41,Candidate 41,candidate41@mailbox.com,JOB-002,2025-09-19,Referral,62.3,True,True,True,True
+861,Candidate 861,candidate861@mailbox.com,JOB-022,2025-01-06,Job Board,63.4,True,False,False,False
+277,Candidate 277,candidate277@mailbox.com,JOB-007,2025-10-13,Campus Drive,73.9,True,True,True,True
+340,Candidate 340,candidate340@mailbox.com,JOB-009,2025-11-22,Job Board,76.2,True,True,True,True
+1246,Candidate 1246,candidate1246@mailbox.com,JOB-030,2025-09-06,Job Board,62.2,False,False,False,False
+600,Candidate 600,candidate600@mailbox.com,JOB-016,2025-02-12,LinkedIn,67.5,False,False,False,False
+186,Candidate 186,candidate186@mailbox.com,JOB-005,2025-07-08,Agency,63.2,False,False,False,False
+800,Candidate 800,candidate800@mailbox.com,JOB-021,2025-05-06,Agency,32.0,True,False,False,False
+889,Candidate 889,candidate889@mailbox.com,JOB-022,2025-02-10,LinkedIn,58.5,True,False,False,False
+907,Candidate 907,candidate907@mailbox.com,JOB-023,2025-11-16,Referral,52.5,False,False,False,False
+62,Candidate 62,candidate62@mailbox.com,JOB-002,2025-09-13,Agency,46.0,True,False,False,False
+579,Candidate 579,candidate579@mailbox.com,JOB-016,2025-01-20,Job Board,32.6,False,False,False,False
+1042,Candidate 1042,candidate1042@mailbox.com,JOB-026,2025-09-26,LinkedIn,56.7,True,True,True,True
+388,Candidate 388,candidate388@mailbox.com,JOB-011,2025-07-13,LinkedIn,49.4,False,False,False,False
+1009,Candidate 1009,candidate1009@mailbox.com,JOB-026,2025-10-27,Job Board,58.2,False,False,False,False
+1134,Candidate 1134,candidate1134@mailbox.com,JOB-028,2025-11-19,LinkedIn,41.4,False,False,False,False
+252,Candidate 252,candidate252@mailbox.com,JOB-007,2025-10-22,Referral,89.2,True,True,False,False
+1085,Candidate 1085,candidate1085@mailbox.com,JOB-027,2025-06-29,Career Site,73.8,True,True,True,False
+726,Candidate 726,candidate726@mailbox.com,JOB-019,2025-10-07,LinkedIn,76.8,True,False,False,False
+308,Candidate 308,candidate308@mailbox.com,JOB-008,2025-05-09,Career Site,50.7,True,True,True,True
+194,Candidate 194,candidate194@mailbox.com,JOB-006,2025-09-13,LinkedIn,45.0,True,False,False,False
+503,Candidate 503,candidate503@mailbox.com,JOB-015,2025-11-04,Job Board,67.1,True,False,False,False
+34,Candidate 34,candidate34@mailbox.com,JOB-002,2025-09-20,Agency,61.6,True,False,False,False
+873,Candidate 873,candidate873@mailbox.com,JOB-022,2025-02-04,Career Site,75.6,True,True,False,False
+58,Candidate 58,candidate58@mailbox.com,JOB-002,2025-09-26,LinkedIn,93.2,False,False,False,False
+706,Candidate 706,candidate706@mailbox.com,JOB-019,2025-10-09,Career Site,54.3,False,False,False,False
+359,Candidate 359,candidate359@mailbox.com,JOB-010,2025-07-09,Agency,86.5,True,False,False,False
+46,Candidate 46,candidate46@mailbox.com,JOB-002,2025-10-14,Career Site,26.4,True,False,False,False
+981,Candidate 981,candidate981@mailbox.com,JOB-025,2025-06-21,Job Board,56.7,False,False,False,False
+900,Candidate 900,candidate900@mailbox.com,JOB-023,2025-12-18,Job Board,76.3,True,False,False,False
+899,Candidate 899,candidate899@mailbox.com,JOB-023,2025-12-01,Job Board,44.4,False,False,False,False
+69,Candidate 69,candidate69@mailbox.com,JOB-002,2025-10-07,Agency,73.2,True,True,False,False
+319,Candidate 319,candidate319@mailbox.com,JOB-008,2025-04-13,Career Site,71.5,False,False,False,False
+292,Candidate 292,candidate292@mailbox.com,JOB-008,2025-04-23,Referral,89.9,False,False,False,False
+47,Candidate 47,candidate47@mailbox.com,JOB-002,2025-10-12,Career Site,59.2,True,False,False,False
+278,Candidate 278,candidate278@mailbox.com,JOB-007,2025-10-26,LinkedIn,58.8,True,True,False,False
+1163,Candidate 1163,candidate1163@mailbox.com,JOB-028,2025-11-11,Job Board,68.0,True,True,False,False
+298,Candidate 298,candidate298@mailbox.com,JOB-008,2025-04-28,Referral,93.0,True,True,True,True
+225,Candidate 225,candidate225@mailbox.com,JOB-006,2025-10-26,Campus Drive,64.6,False,False,False,False
+1119,Candidate 1119,candidate1119@mailbox.com,JOB-028,2025-11-18,LinkedIn,69.9,True,True,True,True
+1005,Candidate 1005,candidate1005@mailbox.com,JOB-026,2025-10-27,Career Site,80.6,True,True,True,False
+365,Candidate 365,candidate365@mailbox.com,JOB-010,2025-06-24,Agency,58.0,False,False,False,False
+824,Candidate 824,candidate824@mailbox.com,JOB-021,2025-06-11,Campus Drive,55.8,True,True,True,True
+367,Candidate 367,candidate367@mailbox.com,JOB-010,2025-06-24,Job Board,61.3,True,False,False,False
+1,Candidate 1,candidate1@mailbox.com,JOB-001,2025-09-09,LinkedIn,77.0,True,False,False,False
+67,Candidate 67,candidate67@mailbox.com,JOB-002,2025-10-20,Job Board,51.1,True,False,False,False
+745,Candidate 745,candidate745@mailbox.com,JOB-019,2025-09-27,Job Board,55.9,True,False,False,False
+32,Candidate 32,candidate32@mailbox.com,JOB-002,2025-10-10,LinkedIn,71.9,False,False,False,False
+642,Candidate 642,candidate642@mailbox.com,JOB-017,2025-03-20,Job Board,63.4,False,False,False,False
+858,Candidate 858,candidate858@mailbox.com,JOB-022,2025-01-17,LinkedIn,91.4,True,True,False,False
+295,Candidate 295,candidate295@mailbox.com,JOB-008,2025-04-29,Career Site,57.9,False,False,False,False
+1037,Candidate 1037,candidate1037@mailbox.com,JOB-026,2025-10-18,LinkedIn,65.2,True,True,True,True
+114,Candidate 114,candidate114@mailbox.com,JOB-003,2025-02-17,LinkedIn,60.3,False,False,False,False
+246,Candidate 246,candidate246@mailbox.com,JOB-007,2025-09-27,Referral,83.1,True,False,False,False
+416,Candidate 416,candidate416@mailbox.com,JOB-012,2025-10-11,LinkedIn,71.5,True,True,False,False
+162,Candidate 162,candidate162@mailbox.com,JOB-005,2025-07-05,LinkedIn,75.7,False,False,False,False
+412,Candidate 412,candidate412@mailbox.com,JOB-012,2025-10-07,Career Site,72.0,False,False,False,False
+952,Candidate 952,candidate952@mailbox.com,JOB-024,2025-03-09,Career Site,77.5,False,False,False,False
+1026,Candidate 1026,candidate1026@mailbox.com,JOB-026,2025-10-29,Campus Drive,56.9,True,True,True,False
+1162,Candidate 1162,candidate1162@mailbox.com,JOB-028,2025-10-19,Job Board,44.8,False,False,False,False
+1173,Candidate 1173,candidate1173@mailbox.com,JOB-028,2025-10-10,LinkedIn,81.9,True,True,True,True
+1011,Candidate 1011,candidate1011@mailbox.com,JOB-026,2025-10-06,Campus Drive,51.7,False,False,False,False
+248,Candidate 248,candidate248@mailbox.com,JOB-007,2025-10-05,Job Board,52.1,False,False,False,False
+1157,Candidate 1157,candidate1157@mailbox.com,JOB-028,2025-10-13,Referral,53.1,False,False,False,False
+1154,Candidate 1154,candidate1154@mailbox.com,JOB-028,2025-10-11,Job Board,16.6,True,False,False,False
+93,Candidate 93,candidate93@mailbox.com,JOB-003,2025-01-20,Career Site,82.4,True,True,False,False
+382,Candidate 382,candidate382@mailbox.com,JOB-011,2025-06-24,Job Board,68.7,False,False,False,False
+115,Candidate 115,candidate115@mailbox.com,JOB-003,2025-01-30,Career Site,62.8,False,False,False,False
+1065,Candidate 1065,candidate1065@mailbox.com,JOB-027,2025-06-25,LinkedIn,55.6,False,False,False,False
+255,Candidate 255,candidate255@mailbox.com,JOB-007,2025-10-20,Job Board,73.8,True,False,False,False
+430,Candidate 430,candidate430@mailbox.com,JOB-012,2025-10-25,LinkedIn,53.6,False,False,False,False
+589,Candidate 589,candidate589@mailbox.com,JOB-016,2025-01-28,LinkedIn,74.2,False,False,False,False
+179,Candidate 179,candidate179@mailbox.com,JOB-005,2025-07-03,LinkedIn,57.5,False,False,False,False
+919,Candidate 919,candidate919@mailbox.com,JOB-023,2025-12-05,LinkedIn,72.0,False,False,False,False
+390,Candidate 390,candidate390@mailbox.com,JOB-011,2025-06-21,LinkedIn,65.0,False,False,False,False
+133,Candidate 133,candidate133@mailbox.com,JOB-004,2025-10-25,LinkedIn,82.0,True,False,False,False
+810,Candidate 810,candidate810@mailbox.com,JOB-021,2025-05-18,Career Site,55.5,False,False,False,False
+1184,Candidate 1184,candidate1184@mailbox.com,JOB-029,2025-11-04,Career Site,52.6,True,True,False,False
+916,Candidate 916,candidate916@mailbox.com,JOB-023,2025-12-10,LinkedIn,56.8,True,False,False,False
+290,Candidate 290,candidate290@mailbox.com,JOB-007,2025-10-11,Career Site,70.1,False,False,False,False
+247,Candidate 247,candidate247@mailbox.com,JOB-007,2025-09-19,LinkedIn,56.1,False,False,False,False
+553,Candidate 553,candidate553@mailbox.com,JOB-016,2025-01-21,LinkedIn,59.8,True,False,False,False
+90,Candidate 90,candidate90@mailbox.com,JOB-003,2025-02-01,Job Board,43.3,True,False,False,False
+193,Candidate 193,candidate193@mailbox.com,JOB-005,2025-07-17,LinkedIn,33.9,True,True,False,False
+803,Candidate 803,candidate803@mailbox.com,JOB-021,2025-05-24,LinkedIn,39.1,False,False,False,False
+1236,Candidate 1236,candidate1236@mailbox.com,JOB-030,2025-07-30,Career Site,67.3,False,False,False,False
+437,Candidate 437,candidate437@mailbox.com,JOB-013,2025-05-01,LinkedIn,42.6,False,False,False,False
+808,Candidate 808,candidate808@mailbox.com,JOB-021,2025-06-01,Agency,91.6,False,False,False,False
+680,Candidate 680,candidate680@mailbox.com,JOB-018,2025-06-13,LinkedIn,52.2,False,False,False,False
+652,Candidate 652,candidate652@mailbox.com,JOB-017,2025-03-26,LinkedIn,50.0,False,False,False,False
+694,Candidate 694,candidate694@mailbox.com,JOB-019,2025-10-25,Job Board,53.3,False,False,False,False
+147,Candidate 147,candidate147@mailbox.com,JOB-004,2025-11-15,Job Board,72.5,True,True,False,False
+119,Candidate 119,candidate119@mailbox.com,JOB-003,2025-01-31,Career Site,65.8,False,False,False,False
+1208,Candidate 1208,candidate1208@mailbox.com,JOB-029,2025-11-26,Agency,51.0,False,False,False,False
+847,Candidate 847,candidate847@mailbox.com,JOB-021,2025-05-16,LinkedIn,76.5,True,False,False,False
+1161,Candidate 1161,candidate1161@mailbox.com,JOB-028,2025-11-10,Referral,80.7,True,True,True,True
+923,Candidate 923,candidate923@mailbox.com,JOB-023,2025-11-23,Career Site,41.1,True,True,True,False
+1069,Candidate 1069,candidate1069@mailbox.com,JOB-027,2025-07-24,Agency,64.9,False,False,False,False
+27,Candidate 27,candidate27@mailbox.com,JOB-002,2025-10-12,Career Site,81.7,False,False,False,False
+1243,Candidate 1243,candidate1243@mailbox.com,JOB-030,2025-08-20,Job Board,56.7,False,False,False,False
+15,Candidate 15,candidate15@mailbox.com,JOB-001,2025-09-12,LinkedIn,53.0,False,False,False,False
+501,Candidate 501,candidate501@mailbox.com,JOB-014,2025-04-14,Job Board,80.3,True,True,True,False
+83,Candidate 83,candidate83@mailbox.com,JOB-003,2025-02-09,Referral,59.3,True,False,False,False
+781,Candidate 781,candidate781@mailbox.com,JOB-020,2025-06-18,Job Board,70.8,True,False,False,False
+1059,Candidate 1059,candidate1059@mailbox.com,JOB-027,2025-07-06,Referral,72.6,True,True,True,True
+799,Candidate 799,candidate799@mailbox.com,JOB-021,2025-05-04,Agency,54.6,True,False,False,False
+601,Candidate 601,candidate601@mailbox.com,JOB-016,2025-02-06,Referral,68.5,True,True,False,False
+274,Candidate 274,candidate274@mailbox.com,JOB-007,2025-10-08,Referral,71.4,True,True,True,False
+685,Candidate 685,candidate685@mailbox.com,JOB-018,2025-06-17,Job Board,51.7,True,True,False,False
+1126,Candidate 1126,candidate1126@mailbox.com,JOB-028,2025-11-04,Career Site,61.6,False,False,False,False
+467,Candidate 467,candidate467@mailbox.com,JOB-013,2025-05-30,LinkedIn,54.2,False,False,False,False
+1159,Candidate 1159,candidate1159@mailbox.com,JOB-028,2025-10-18,LinkedIn,52.7,False,False,False,False
+1181,Candidate 1181,candidate1181@mailbox.com,JOB-029,2025-12-10,LinkedIn,77.1,False,False,False,False
+894,Candidate 894,candidate894@mailbox.com,JOB-023,2025-11-13,Job Board,56.2,False,False,False,False
+448,Candidate 448,candidate448@mailbox.com,JOB-013,2025-04-21,LinkedIn,66.3,True,True,False,False
+372,Candidate 372,candidate372@mailbox.com,JOB-010,2025-07-10,Campus Drive,65.9,False,False,False,False
+558,Candidate 558,candidate558@mailbox.com,JOB-016,2025-02-18,Job Board,70.6,False,False,False,False
+787,Candidate 787,candidate787@mailbox.com,JOB-021,2025-05-31,Job Board,80.7,True,True,True,True
+272,Candidate 272,candidate272@mailbox.com,JOB-007,2025-10-15,Career Site,84.8,True,True,True,False
+606,Candidate 606,candidate606@mailbox.com,JOB-016,2025-01-17,LinkedIn,75.1,False,False,False,False
+450,Candidate 450,candidate450@mailbox.com,JOB-013,2025-05-25,LinkedIn,81.6,True,False,False,False
+1075,Candidate 1075,candidate1075@mailbox.com,JOB-027,2025-06-21,Career Site,58.6,True,False,False,False
+524,Candidate 524,candidate524@mailbox.com,JOB-015,2025-10-05,Career Site,72.4,True,True,False,False
+215,Candidate 215,candidate215@mailbox.com,JOB-006,2025-09-30,Job Board,60.2,False,False,False,False
+345,Candidate 345,candidate345@mailbox.com,JOB-009,2025-11-13,Campus Drive,89.8,True,False,False,False
+1219,Candidate 1219,candidate1219@mailbox.com,JOB-029,2025-11-06,LinkedIn,65.6,True,True,False,False
+148,Candidate 148,candidate148@mailbox.com,JOB-004,2025-11-03,Job Board,56.8,False,False,False,False
+413,Candidate 413,candidate413@mailbox.com,JOB-012,2025-09-21,LinkedIn,52.0,True,False,False,False
+805,Candidate 805,candidate805@mailbox.com,JOB-021,2025-05-13,Job Board,59.5,True,True,False,False
+1128,Candidate 1128,candidate1128@mailbox.com,JOB-028,2025-11-12,Job Board,39.1,True,False,False,False
+343,Candidate 343,candidate343@mailbox.com,JOB-009,2025-11-25,Career Site,43.4,False,False,False,False
+174,Candidate 174,candidate174@mailbox.com,JOB-005,2025-07-11,Job Board,64.1,True,True,False,False
+1027,Candidate 1027,candidate1027@mailbox.com,JOB-026,2025-10-13,LinkedIn,72.3,True,False,False,False
+751,Candidate 751,candidate751@mailbox.com,JOB-020,2025-07-26,LinkedIn,63.2,True,True,False,False
+306,Candidate 306,candidate306@mailbox.com,JOB-008,2025-05-02,Job Board,55.1,True,True,False,False
+544,Candidate 544,candidate544@mailbox.com,JOB-015,2025-10-04,LinkedIn,58.4,True,True,True,False
+956,Candidate 956,candidate956@mailbox.com,JOB-024,2025-04-02,Job Board,60.8,False,False,False,False
+770,Candidate 770,candidate770@mailbox.com,JOB-020,2025-07-20,LinkedIn,63.7,True,True,False,False
+935,Candidate 935,candidate935@mailbox.com,JOB-024,2025-04-16,LinkedIn,75.1,True,True,True,False
+286,Candidate 286,candidate286@mailbox.com,JOB-007,2025-10-05,Agency,45.3,True,False,False,False
+222,Candidate 222,candidate222@mailbox.com,JOB-006,2025-10-03,LinkedIn,65.7,True,True,False,False
+801,Candidate 801,candidate801@mailbox.com,JOB-021,2025-06-12,Job Board,68.4,True,True,True,True
+23,Candidate 23,candidate23@mailbox.com,JOB-002,2025-10-17,Job Board,56.7,True,True,True,True
+973,Candidate 973,candidate973@mailbox.com,JOB-024,2025-03-08,Job Board,94.2,True,True,False,False
+117,Candidate 117,candidate117@mailbox.com,JOB-003,2025-01-21,LinkedIn,69.2,False,False,False,False
+999,Candidate 999,candidate999@mailbox.com,JOB-026,2025-10-25,Career Site,69.1,False,False,False,False
+985,Candidate 985,candidate985@mailbox.com,JOB-025,2025-07-02,LinkedIn,84.4,True,True,True,False
+362,Candidate 362,candidate362@mailbox.com,JOB-010,2025-07-02,Job Board,58.3,True,False,False,False
+96,Candidate 96,candidate96@mailbox.com,JOB-003,2025-01-27,Campus Drive,62.1,True,True,True,True
+1143,Candidate 1143,candidate1143@mailbox.com,JOB-028,2025-10-22,Job Board,80.2,False,False,False,False
+262,Candidate 262,candidate262@mailbox.com,JOB-007,2025-10-16,Agency,39.1,False,False,False,False
+1001,Candidate 1001,candidate1001@mailbox.com,JOB-026,2025-09-29,Career Site,83.6,True,True,True,True
+1093,Candidate 1093,candidate1093@mailbox.com,JOB-027,2025-06-20,LinkedIn,79.4,True,True,True,False
+825,Candidate 825,candidate825@mailbox.com,JOB-021,2025-06-11,Agency,55.7,True,False,False,False
+180,Candidate 180,candidate180@mailbox.com,JOB-005,2025-07-18,Referral,64.1,False,False,False,False
+103,Candidate 103,candidate103@mailbox.com,JOB-003,2025-02-24,Referral,76.0,True,False,False,False
+575,Candidate 575,candidate575@mailbox.com,JOB-016,2025-01-28,LinkedIn,73.3,True,True,True,True
+969,Candidate 969,candidate969@mailbox.com,JOB-024,2025-04-14,Career Site,87.0,False,False,False,False
+564,Candidate 564,candidate564@mailbox.com,JOB-016,2025-02-07,LinkedIn,76.3,True,False,False,False
+185,Candidate 185,candidate185@mailbox.com,JOB-005,2025-07-05,LinkedIn,50.5,False,False,False,False
+468,Candidate 468,candidate468@mailbox.com,JOB-013,2025-05-11,LinkedIn,69.7,False,False,False,False
+381,Candidate 381,candidate381@mailbox.com,JOB-011,2025-06-14,Referral,96.5,True,False,False,False
+604,Candidate 604,candidate604@mailbox.com,JOB-016,2025-02-11,Career Site,81.9,True,True,True,True
+72,Candidate 72,candidate72@mailbox.com,JOB-002,2025-09-25,Job Board,67.5,False,False,False,False
+1063,Candidate 1063,candidate1063@mailbox.com,JOB-027,2025-06-21,Job Board,55.5,True,False,False,False
+1196,Candidate 1196,candidate1196@mailbox.com,JOB-029,2025-12-10,Referral,98.0,True,True,False,False
+347,Candidate 347,candidate347@mailbox.com,JOB-009,2025-11-29,Career Site,57.9,True,False,False,False
+988,Candidate 988,candidate988@mailbox.com,JOB-025,2025-07-13,LinkedIn,34.7,False,False,False,False
+1141,Candidate 1141,candidate1141@mailbox.com,JOB-028,2025-11-18,Job Board,63.7,False,False,False,False
+30,Candidate 30,candidate30@mailbox.com,JOB-002,2025-09-10,Job Board,75.5,True,True,False,False
+1046,Candidate 1046,candidate1046@mailbox.com,JOB-026,2025-10-22,LinkedIn,59.4,True,False,False,False
+40,Candidate 40,candidate40@mailbox.com,JOB-002,2025-10-13,Referral,67.9,False,False,False,False
+505,Candidate 505,candidate505@mailbox.com,JOB-015,2025-11-03,Referral,75.1,False,False,False,False
+158,Candidate 158,candidate158@mailbox.com,JOB-004,2025-10-27,LinkedIn,44.8,False,False,False,False
+659,Candidate 659,candidate659@mailbox.com,JOB-018,2025-07-11,LinkedIn,66.1,True,True,False,False
+971,Candidate 971,candidate971@mailbox.com,JOB-024,2025-03-29,Career Site,79.0,True,False,False,False
+636,Candidate 636,candidate636@mailbox.com,JOB-017,2025-03-01,Career Site,54.6,True,False,False,False
+1113,Candidate 1113,candidate1113@mailbox.com,JOB-027,2025-06-25,Job Board,82.7,True,False,False,False
+395,Candidate 395,candidate395@mailbox.com,JOB-011,2025-06-17,Referral,83.2,True,True,False,False
+53,Candidate 53,candidate53@mailbox.com,JOB-002,2025-09-10,Job Board,57.2,False,False,False,False
+892,Candidate 892,candidate892@mailbox.com,JOB-023,2025-12-12,LinkedIn,77.4,True,True,True,False
+360,Candidate 360,candidate360@mailbox.com,JOB-010,2025-07-22,Job Board,92.2,True,True,True,False
+790,Candidate 790,candidate790@mailbox.com,JOB-021,2025-05-13,LinkedIn,43.7,True,True,True,False
+403,Candidate 403,candidate403@mailbox.com,JOB-011,2025-07-06,Career Site,74.3,True,True,False,False
+422,Candidate 422,candidate422@mailbox.com,JOB-012,2025-10-11,Campus Drive,90.1,True,True,True,True
+449,Candidate 449,candidate449@mailbox.com,JOB-013,2025-05-24,Job Board,59.5,True,False,False,False
+678,Candidate 678,candidate678@mailbox.com,JOB-018,2025-06-14,Job Board,72.8,False,False,False,False
+285,Candidate 285,candidate285@mailbox.com,JOB-007,2025-09-22,Campus Drive,56.8,True,False,False,False
+593,Candidate 593,candidate593@mailbox.com,JOB-016,2025-01-26,LinkedIn,65.6,True,True,False,False
+228,Candidate 228,candidate228@mailbox.com,JOB-006,2025-10-20,LinkedIn,59.8,False,False,False,False
+354,Candidate 354,candidate354@mailbox.com,JOB-010,2025-06-25,Referral,58.5,True,True,True,True
+772,Candidate 772,candidate772@mailbox.com,JOB-020,2025-06-14,Campus Drive,96.8,True,True,True,True
+10,Candidate 10,candidate10@mailbox.com,JOB-001,2025-08-28,Job Board,76.7,False,False,False,False
+1048,Candidate 1048,candidate1048@mailbox.com,JOB-027,2025-07-04,Job Board,77.2,False,False,False,False
+31,Candidate 31,candidate31@mailbox.com,JOB-002,2025-10-04,Job Board,55.6,False,False,False,False
+1123,Candidate 1123,candidate1123@mailbox.com,JOB-028,2025-11-04,Career Site,87.7,False,False,False,False
+692,Candidate 692,candidate692@mailbox.com,JOB-019,2025-10-29,Job Board,64.3,False,False,False,False
+1013,Candidate 1013,candidate1013@mailbox.com,JOB-026,2025-10-11,Job Board,56.5,False,False,False,False
+816,Candidate 816,candidate816@mailbox.com,JOB-021,2025-06-06,LinkedIn,63.0,False,False,False,False
+335,Candidate 335,candidate335@mailbox.com,JOB-009,2025-12-10,Referral,62.1,False,False,False,False
+463,Candidate 463,candidate463@mailbox.com,JOB-013,2025-05-14,Job Board,67.9,True,False,False,False
+8,Candidate 8,candidate8@mailbox.com,JOB-001,2025-08-31,LinkedIn,63.3,False,False,False,False
+518,Candidate 518,candidate518@mailbox.com,JOB-015,2025-11-14,Job Board,74.5,False,False,False,False
+198,Candidate 198,candidate198@mailbox.com,JOB-006,2025-10-17,Career Site,62.4,False,False,False,False
+297,Candidate 297,candidate297@mailbox.com,JOB-008,2025-05-06,Agency,72.3,True,True,False,False
+393,Candidate 393,candidate393@mailbox.com,JOB-011,2025-07-13,Career Site,64.9,True,True,False,False
+846,Candidate 846,candidate846@mailbox.com,JOB-021,2025-05-19,Job Board,52.7,True,False,False,False
+1122,Candidate 1122,candidate1122@mailbox.com,JOB-028,2025-11-21,Job Board,58.5,True,False,False,False
+994,Candidate 994,candidate994@mailbox.com,JOB-025,2025-07-16,Career Site,74.5,True,False,False,False
+829,Candidate 829,candidate829@mailbox.com,JOB-021,2025-05-10,Career Site,72.3,True,True,True,True
+774,Candidate 774,candidate774@mailbox.com,JOB-020,2025-06-24,Agency,72.6,True,True,True,False
+511,Candidate 511,candidate511@mailbox.com,JOB-015,2025-10-10,Agency,62.0,True,False,False,False
+947,Candidate 947,candidate947@mailbox.com,JOB-024,2025-04-12,Campus Drive,58.6,False,False,False,False
+123,Candidate 123,candidate123@mailbox.com,JOB-003,2025-02-07,Job Board,52.2,False,False,False,False
+689,Candidate 689,candidate689@mailbox.com,JOB-019,2025-09-29,Job Board,71.8,False,False,False,False
+379,Candidate 379,candidate379@mailbox.com,JOB-011,2025-07-15,Job Board,45.1,True,False,False,False
+39,Candidate 39,candidate39@mailbox.com,JOB-002,2025-09-15,Job Board,74.4,True,True,True,False
+1103,Candidate 1103,candidate1103@mailbox.com,JOB-027,2025-07-11,Referral,94.6,True,False,False,False
+855,Candidate 855,candidate855@mailbox.com,JOB-022,2025-02-11,Agency,63.9,True,True,False,False
+811,Candidate 811,candidate811@mailbox.com,JOB-021,2025-05-12,Job Board,67.9,True,True,False,False
+163,Candidate 163,candidate163@mailbox.com,JOB-005,2025-07-20,Job Board,78.9,True,True,True,True
+68,Candidate 68,candidate68@mailbox.com,JOB-002,2025-10-11,Career Site,64.6,False,False,False,False
+125,Candidate 125,candidate125@mailbox.com,JOB-003,2025-02-23,Job Board,55.9,False,False,False,False
+552,Candidate 552,candidate552@mailbox.com,JOB-016,2025-01-19,Campus Drive,74.4,True,False,False,False
+5,Candidate 5,candidate5@mailbox.com,JOB-001,2025-08-16,Job Board,71.1,False,False,False,False
+1109,Candidate 1109,candidate1109@mailbox.com,JOB-027,2025-06-27,Job Board,66.5,False,False,False,False
+534,Candidate 534,candidate534@mailbox.com,JOB-015,2025-11-14,Career Site,63.6,True,False,False,False
+1076,Candidate 1076,candidate1076@mailbox.com,JOB-027,2025-08-02,LinkedIn,59.6,False,False,False,False
+301,Candidate 301,candidate301@mailbox.com,JOB-008,2025-04-12,LinkedIn,48.9,True,False,False,False
+612,Candidate 612,candidate612@mailbox.com,JOB-016,2025-02-02,LinkedIn,65.8,True,False,False,False
+748,Candidate 748,candidate748@mailbox.com,JOB-019,2025-09-23,LinkedIn,45.8,True,True,False,False
+288,Candidate 288,candidate288@mailbox.com,JOB-007,2025-10-17,Job Board,49.3,True,False,False,False
+749,Candidate 749,candidate749@mailbox.com,JOB-019,2025-11-04,LinkedIn,57.9,False,False,False,False
+428,Candidate 428,candidate428@mailbox.com,JOB-012,2025-10-20,LinkedIn,67.1,True,True,True,False
+609,Candidate 609,candidate609@mailbox.com,JOB-016,2025-02-06,Career Site,43.6,True,False,False,False
+962,Candidate 962,candidate962@mailbox.com,JOB-024,2025-03-10,Job Board,70.6,False,False,False,False
+856,Candidate 856,candidate856@mailbox.com,JOB-022,2025-01-14,Career Site,60.9,True,True,False,False
+869,Candidate 869,candidate869@mailbox.com,JOB-022,2025-01-16,Referral,70.2,True,True,False,False
+507,Candidate 507,candidate507@mailbox.com,JOB-015,2025-11-14,Referral,55.7,False,False,False,False
+357,Candidate 357,candidate357@mailbox.com,JOB-010,2025-06-23,Job Board,75.9,True,False,False,False
+400,Candidate 400,candidate400@mailbox.com,JOB-011,2025-06-26,Career Site,84.8,True,True,False,False
+990,Candidate 990,candidate990@mailbox.com,JOB-025,2025-07-14,Campus Drive,50.1,True,True,True,False
+353,Candidate 353,candidate353@mailbox.com,JOB-010,2025-06-15,Agency,48.9,False,False,False,False
+1160,Candidate 1160,candidate1160@mailbox.com,JOB-028,2025-10-20,LinkedIn,49.2,False,False,False,False
+1033,Candidate 1033,candidate1033@mailbox.com,JOB-026,2025-09-30,Job Board,61.3,False,False,False,False
+699,Candidate 699,candidate699@mailbox.com,JOB-019,2025-09-23,Job Board,48.8,True,True,False,False
+998,Candidate 998,candidate998@mailbox.com,JOB-026,2025-10-07,Referral,76.4,True,True,False,False
+837,Candidate 837,candidate837@mailbox.com,JOB-021,2025-05-02,Career Site,82.3,False,False,False,False
+668,Candidate 668,candidate668@mailbox.com,JOB-018,2025-06-03,LinkedIn,75.0,False,False,False,False
+261,Candidate 261,candidate261@mailbox.com,JOB-007,2025-09-25,LinkedIn,46.7,False,False,False,False
+1055,Candidate 1055,candidate1055@mailbox.com,JOB-027,2025-07-30,Job Board,56.7,True,False,False,False
+334,Candidate 334,candidate334@mailbox.com,JOB-009,2025-12-18,Referral,59.0,False,False,False,False
+154,Candidate 154,candidate154@mailbox.com,JOB-004,2025-11-11,Job Board,38.1,False,False,False,False
+397,Candidate 397,candidate397@mailbox.com,JOB-011,2025-07-23,Career Site,83.3,False,False,False,False
+788,Candidate 788,candidate788@mailbox.com,JOB-021,2025-05-28,Referral,85.4,False,False,False,False
+502,Candidate 502,candidate502@mailbox.com,JOB-014,2025-03-23,Campus Drive,87.7,True,True,True,True
+817,Candidate 817,candidate817@mailbox.com,JOB-021,2025-05-05,Referral,68.2,False,False,False,False
+1182,Candidate 1182,candidate1182@mailbox.com,JOB-029,2025-12-07,LinkedIn,93.1,True,True,True,True
+722,Candidate 722,candidate722@mailbox.com,JOB-019,2025-10-17,Career Site,75.3,False,False,False,False
+374,Candidate 374,candidate374@mailbox.com,JOB-010,2025-07-25,Job Board,60.4,False,False,False,False
+591,Candidate 591,candidate591@mailbox.com,JOB-016,2025-02-01,Career Site,85.0,True,False,False,False
+313,Candidate 313,candidate313@mailbox.com,JOB-008,2025-04-04,LinkedIn,52.9,True,True,False,False
+826,Candidate 826,candidate826@mailbox.com,JOB-021,2025-05-18,Career Site,62.6,True,True,False,False
+599,Candidate 599,candidate599@mailbox.com,JOB-016,2025-02-15,Job Board,69.0,False,False,False,False
+43,Candidate 43,candidate43@mailbox.com,JOB-002,2025-09-11,LinkedIn,65.5,True,False,False,False
+646,Candidate 646,candidate646@mailbox.com,JOB-017,2025-03-30,Job Board,59.4,True,True,False,False
+1170,Candidate 1170,candidate1170@mailbox.com,JOB-028,2025-11-04,Job Board,57.3,True,False,False,False
+29,Candidate 29,candidate29@mailbox.com,JOB-002,2025-09-08,LinkedIn,62.9,True,True,True,True
+523,Candidate 523,candidate523@mailbox.com,JOB-015,2025-10-06,LinkedIn,65.8,False,False,False,False
+1021,Candidate 1021,candidate1021@mailbox.com,JOB-026,2025-10-23,LinkedIn,75.6,True,True,True,True
+763,Candidate 763,candidate763@mailbox.com,JOB-020,2025-06-25,Job Board,76.9,True,False,False,False
+1067,Candidate 1067,candidate1067@mailbox.com,JOB-027,2025-07-21,Job Board,73.7,True,True,False,False
+141,Candidate 141,candidate141@mailbox.com,JOB-004,2025-10-29,LinkedIn,64.0,True,True,True,True
+877,Candidate 877,candidate877@mailbox.com,JOB-022,2025-01-30,Career Site,53.7,True,True,False,False
+705,Candidate 705,candidate705@mailbox.com,JOB-019,2025-10-07,Campus Drive,43.7,False,False,False,False
+1102,Candidate 1102,candidate1102@mailbox.com,JOB-027,2025-07-20,LinkedIn,43.6,False,False,False,False
+984,Candidate 984,candidate984@mailbox.com,JOB-025,2025-07-09,Referral,75.2,True,False,False,False
+408,Candidate 408,candidate408@mailbox.com,JOB-011,2025-07-23,Job Board,72.4,True,False,False,False
+1250,Candidate 1250,candidate1250@mailbox.com,JOB-030,2025-08-06,Career Site,87.3,False,False,False,False
+936,Candidate 936,candidate936@mailbox.com,JOB-024,2025-03-17,Job Board,65.5,False,False,False,False
+137,Candidate 137,candidate137@mailbox.com,JOB-004,2025-10-10,LinkedIn,56.5,True,False,False,False
+1004,Candidate 1004,candidate1004@mailbox.com,JOB-026,2025-11-04,Career Site,65.0,False,False,False,False
+930,Candidate 930,candidate930@mailbox.com,JOB-024,2025-04-15,Job Board,44.8,False,False,False,False
+783,Candidate 783,candidate783@mailbox.com,JOB-020,2025-07-16,Job Board,58.9,False,False,False,False
+446,Candidate 446,candidate446@mailbox.com,JOB-013,2025-04-20,Job Board,59.0,False,False,False,False
+670,Candidate 670,candidate670@mailbox.com,JOB-018,2025-06-27,LinkedIn,86.3,True,True,True,True
+744,Candidate 744,candidate744@mailbox.com,JOB-019,2025-11-02,LinkedIn,57.8,True,False,False,False
+273,Candidate 273,candidate273@mailbox.com,JOB-007,2025-10-23,Agency,55.7,False,False,False,False
+1187,Candidate 1187,candidate1187@mailbox.com,JOB-029,2025-10-28,LinkedIn,68.8,False,False,False,False
+520,Candidate 520,candidate520@mailbox.com,JOB-015,2025-10-29,LinkedIn,60.9,False,False,False,False
+815,Candidate 815,candidate815@mailbox.com,JOB-021,2025-06-15,LinkedIn,67.0,True,False,False,False
+819,Candidate 819,candidate819@mailbox.com,JOB-021,2025-06-06,Job Board,35.2,False,False,False,False
+378,Candidate 378,candidate378@mailbox.com,JOB-011,2025-07-02,Career Site,56.0,False,False,False,False
+735,Candidate 735,candidate735@mailbox.com,JOB-019,2025-10-20,LinkedIn,78.5,True,True,True,True
+499,Candidate 499,candidate499@mailbox.com,JOB-014,2025-03-27,LinkedIn,86.0,True,True,False,False
+615,Candidate 615,candidate615@mailbox.com,JOB-017,2025-02-23,LinkedIn,92.6,True,True,False,False
+1188,Candidate 1188,candidate1188@mailbox.com,JOB-029,2025-10-31,Job Board,76.3,True,False,False,False
+1146,Candidate 1146,candidate1146@mailbox.com,JOB-028,2025-11-12,Career Site,75.1,False,False,False,False
+1105,Candidate 1105,candidate1105@mailbox.com,JOB-027,2025-07-25,Career Site,78.9,True,False,False,False
+946,Candidate 946,candidate946@mailbox.com,JOB-024,2025-04-05,Referral,93.9,False,False,False,False
+677,Candidate 677,candidate677@mailbox.com,JOB-018,2025-06-22,LinkedIn,59.2,True,True,True,False
+989,Candidate 989,candidate989@mailbox.com,JOB-025,2025-07-06,Job Board,49.5,True,True,False,False
+98,Candidate 98,candidate98@mailbox.com,JOB-003,2025-02-21,Job Board,58.7,False,False,False,False
+663,Candidate 663,candidate663@mailbox.com,JOB-018,2025-06-24,Job Board,78.9,False,False,False,False
+129,Candidate 129,candidate129@mailbox.com,JOB-004,2025-11-18,Job Board,56.9,True,False,False,False
+891,Candidate 891,candidate891@mailbox.com,JOB-023,2025-11-15,Job Board,67.3,True,False,False,False
+1138,Candidate 1138,candidate1138@mailbox.com,JOB-028,2025-10-20,Job Board,36.1,False,False,False,False
+860,Candidate 860,candidate860@mailbox.com,JOB-022,2025-01-22,Agency,49.6,False,False,False,False
+623,Candidate 623,candidate623@mailbox.com,JOB-017,2025-02-24,Agency,64.7,True,True,True,True
+545,Candidate 545,candidate545@mailbox.com,JOB-016,2025-02-20,Job Board,51.5,True,False,False,False
+380,Candidate 380,candidate380@mailbox.com,JOB-011,2025-06-19,Job Board,73.4,False,False,False,False
+704,Candidate 704,candidate704@mailbox.com,JOB-019,2025-10-23,Job Board,41.2,False,False,False,False
+204,Candidate 204,candidate204@mailbox.com,JOB-006,2025-09-16,Job Board,72.5,True,True,True,True
+344,Candidate 344,candidate344@mailbox.com,JOB-009,2025-11-30,Campus Drive,69.2,True,True,True,True

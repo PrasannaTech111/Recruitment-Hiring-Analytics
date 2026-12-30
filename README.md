@@ -18,19 +18,19 @@ Most data projects start from one clean CSV. This one doesn't:
 4. **Two different audiences for the findings** — a [weekly hiring report](docs/WEEKLY_HIRING_REPORT.md) and a [customer-support example](docs/CUSTOMER_SUPPORT_EXAMPLE.md) — because explaining numbers to a founder and to a customer aren't the same task.
 5. **Documented like a real system**, not just code — see the [data dictionary](docs/DATA_DICTIONARY.md).
 
-## How this maps to the actual job description
+## What this project covers
 
-| What the job asks for | Where this project proves it |
+| Responsibility | Where it shows up |
 |---|---|
-| Collect, clean and organise data from the hiring platform, job boards and internal tools | `raw_data/` (3 messy sources) → `scripts/02_clean_and_build_db.py` |
-| Write SQL queries to answer questions from product, sales and customer teams | `sql/queries.sql` — each query framed as a specific stakeholder's question |
-| Build and maintain reports and dashboards | `dashboard.html`, `excel/Recruitment_Analytics.xlsx` |
-| Track applicants per job, time to hire, source of hire, offer acceptance | Covered directly — see Q1–Q4 in `sql/queries.sql` |
-| Spot trends and unusual patterns, explain in plain language | A genuine Oct/Nov time-to-hire anomaly, flagged and explained in `docs/WEEKLY_HIRING_REPORT.md` |
-| Prepare short weekly/monthly reports for leadership | `docs/WEEKLY_HIRING_REPORT.md` |
-| Help customers understand their own hiring reports | `docs/CUSTOMER_SUPPORT_EXAMPLE.md` |
-| Keep data accurate, documented and easy to use | `docs/DATA_DICTIONARY.md` |
-| *(AI screening evaluation — deliberately NOT covered here)* | See Project 2 — a dedicated model-evaluation project |
+| Pulling together messy data from more than one source and cleaning it up | `raw_data/` (3 messy sources) → `scripts/02_clean_and_build_db.py` |
+| Answering real questions with SQL — not just running generic queries | `sql/queries.sql` — each one framed around an actual question someone would ask |
+| Putting together a report or dashboard people can actually use | `dashboard.html`, `excel/Recruitment_Analytics.xlsx` |
+| Tracking the core hiring numbers — applicants per job, time to hire, source of hire, offer acceptance | See Q1–Q4 in `sql/queries.sql` |
+| Catching something unusual in the data and explaining it plainly | A real Oct/Nov time-to-hire spike, flagged and explained in `docs/WEEKLY_HIRING_REPORT.md` |
+| Writing a short report someone non-technical could read | `docs/WEEKLY_HIRING_REPORT.md` |
+| Explaining a number to someone who isn't an analyst | `docs/CUSTOMER_SUPPORT_EXAMPLE.md` |
+| Keeping the data documented so someone else could pick it up | `docs/DATA_DICTIONARY.md` |
+
 
 ## Tech stack
 Python (pandas, matplotlib), SQL (SQLite), Excel (openpyxl, live formulas — 1,097 formulas, zero errors), HTML/CSS.

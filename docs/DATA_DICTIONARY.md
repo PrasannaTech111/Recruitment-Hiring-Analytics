@@ -1,9 +1,6 @@
 # Data Dictionary — Recruitment Analytics Database
 
-This documents every table so anyone on the team (not just the person who
-built it) can use this data correctly. This exists because "keep our data
-accurate, documented and easy for others to use" is a listed responsibility
-for this role — not an afterthought.
+This documents every table so anyone on the team — not just the person who built it — can use this data correctly without guessing what a column means.
 
 ## `jobs`
 Job postings. One row per job.

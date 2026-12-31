@@ -30,7 +30,6 @@ Most data projects start from one clean CSV. This one doesn't:
 | Writing a short report someone non-technical could read | `docs/WEEKLY_HIRING_REPORT.md` |
 | Explaining a number to someone who isn't an analyst | `docs/CUSTOMER_SUPPORT_EXAMPLE.md` |
 | Keeping the data documented so someone else could pick it up | `docs/DATA_DICTIONARY.md` |
-| *(Evaluating AI/model scores against outcomes — that's a separate project, not this one)* | |
 
 ## Tech stack
 Python (pandas, matplotlib), SQL (SQLite), Excel (openpyxl, live formulas — 1,097 formulas, zero errors), HTML/CSS.

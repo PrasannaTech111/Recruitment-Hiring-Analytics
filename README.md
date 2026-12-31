@@ -66,18 +66,3 @@ python3 04_charts.py
 python3 05_build_excel.py
 cd .. && open dashboard.html
 ```
-
-## Tech stack
-Python (pandas, matplotlib), SQL (SQLite), Excel (openpyxl, live formulas — 1,097 formulas, zero errors), HTML/CSS.
-
-## Run it yourself
-```bash
-pip install pandas numpy matplotlib openpyxl
-cd scripts
-python3 01_generate_raw_data.py
-python3 02_clean_and_build_db.py
-python3 03_sql_queries.py
-python3 04_charts.py
-python3 05_build_excel.py
-cd .. && open dashboard.html
-```

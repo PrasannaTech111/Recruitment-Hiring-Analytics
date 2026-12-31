@@ -2,8 +2,7 @@
 
 A recruitment analytics project built on a simulated AI-recruitment-platform database — cleaning messy multi-source data, answering real hiring questions with SQL, and reporting results for both leadership and customers.
 
-**[Live dashboard](#)** — **[Live dashboard](https://prasannatech111.github.io/Recruitment-Hiring-Analytics/dashboard.html)**
-
+**[Live dashboard](https://prasannatech111.github.io/Recruitment-Hiring-Analytics/dashboard.html)**
 > All data in this project is **synthetic** — generated to resemble realistic recruitment patterns, not any real company's data.
 
 ## The question this answers

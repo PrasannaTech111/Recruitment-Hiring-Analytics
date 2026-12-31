@@ -1,11 +1,6 @@
 # Example: Helping a Customer Understand Their Hiring Report
 
-This is a sample of the kind of support conversation a Data Analyst at
-at a hiring-tech platform would handle — a customer looking at their own dashboard and
-asking what it means. Included because "help customers understand their
-own hiring reports when they need support" is a listed responsibility,
-and nothing else in this project demonstrates it directly.
-
+>"This is a sample of the kind of support conversation a Data Analyst would handle — a customer looking at their own hiring dashboard and asking what a number means."
 ---
 
 **Customer's question (via support chat):**

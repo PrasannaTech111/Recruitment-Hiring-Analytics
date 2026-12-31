@@ -18,26 +18,6 @@ Most data projects start from one clean CSV. This one doesn't:
 4. **Two different audiences for the findings** — a [weekly hiring report](docs/WEEKLY_HIRING_REPORT.md) and a [customer-support example](docs/CUSTOMER_SUPPORT_EXAMPLE.md) — because explaining numbers to a founder and to a customer aren't the same task.
 5. **Documented like a real system**, not just code — see the [data dictionary](docs/DATA_DICTIONARY.md).
 
-## Recruitment Intelligence & Hiring Analytics
-
-A recruitment analytics project built on a simulated AI-recruitment-platform database — cleaning messy multi-source data, answering real hiring questions with SQL, and reporting results for both leadership and customers.
-
-**[Live dashboard](#)** — open `dashboard.html`, or visit the GitHub Pages link once deployed.
-
-> All data in this project is **synthetic** — generated to resemble realistic recruitment patterns, not any real company's data.
-
-## The question this answers
-*"Given a recruitment platform's hiring data, can I tell its team what's actually going on?"*
-
-## What makes this different from a typical portfolio project
-Most data projects start from one clean CSV. This one doesn't:
-
-1. **Three messy, real-shaped raw sources** are merged and cleaned — an ATS export, a job-board export (different column names, DD/MM/YYYY dates, inconsistent spelling like "linkedin"/"LinkedIn "/"JobBoard"), and a recruiter's manual tracking sheet (missing values). 396 duplicate/overlapping records are identified and removed during cleaning — see [`scripts/02_clean_and_build_db.py`](scripts/02_clean_and_build_db.py).
-2. **One normalized relational database**, not a flat table: `jobs → applications → candidates`, plus `interviews` and `offers`, with real foreign keys.
-3. **SQL framed as actual stakeholder questions** (a PM, a salesperson, a recruiter manager, leadership) — not generic exploration. See [`sql/queries.sql`](sql/queries.sql).
-4. **Two different audiences for the findings** — a [weekly hiring report](docs/WEEKLY_HIRING_REPORT.md) and a [customer-support example](docs/CUSTOMER_SUPPORT_EXAMPLE.md) — because explaining numbers to a founder and to a customer aren't the same task.
-5. **Documented like a real system**, not just code — see the [data dictionary](docs/DATA_DICTIONARY.md).
-
 ## What this project covers
 
 | Responsibility | Where it shows up |
